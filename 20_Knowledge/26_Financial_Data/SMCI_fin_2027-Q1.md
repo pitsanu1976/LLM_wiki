@@ -87,3 +87,13 @@ F verdict: **ผ่าน** (ความมั่นใจกลาง) — ผ
 - verdict **ตัดสินไม่ได้** (ข้อ 4 ไม่มีจำนวน, ข้อ 1 ตึงตัว −$6.5B TTM)
 
 รายงานรอบ: `workspace/reports/finance/2026-11-27-SMCI.md`
+
+## อัปเดต 2026-12-01 — ITC 337-TA-1523 ปิดด้วย settlement (ปฐมภูมิ)
+
+- **91 FR 75872, เผยแพร่ 2026-11-24** (Federal Register doc 2026-23863, Investigation No. 337-TA-1523): Commission **ไม่ทบทวน** initial determination (Order No. 5) ที่อนุญาต joint motion **terminate ทั้งคดีเพราะ settlement** — คดีสิ้นสุดทั้งฉบับ · Commission vote 2026-11-19
+- ผู้ยื่นคำร้อง = **Netlist**; respondents = Micron, HPE, Lenovo, Lenovo US และ **Super Micro** · Netlist–Micron ตกลงกัน และ **ถอนคำร้องเฉพาะ SMCI/HP/Lenovo** เพราะได้รับผลิตภัณฑ์ที่ถูกกล่าวหาจาก Micron
+- **ไม่มีจำนวนเงิน/ข้อผูกพันชดเชยต่อ SMCI ในคำประกาศ** — ตัว settlement agreement เป็น confidential ⇒ ระบุได้แค่ "ไม่มีตัวเลขในเอกสาร public" ไม่ใช่ "ยืนยันว่าไม่มีค่าชดเชย"
+- ผลต่อเกต: **ไม่เข้าข้อ 4** ของงาน DAILY-2026-12-01 (ไม่ใช่ impairment, ไม่ใช่ข้อ 3)
+- แหล่ง: federalregister.gov/api/v1/documents/2026-23863.json + full_text (เปิด 2026-12-01 10:17Z) · รายงานเต็ม `reports/finance/2026-12-01-SMCI.md`
+
+[[SMCI]] · [[trading-finance-moc]]
