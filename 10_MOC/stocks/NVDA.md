@@ -79,10 +79,10 @@ related:
 
 ## 💰 Financial
 <!-- agent:finance:begin -->
-**finance · งบ Q3 FY2027 (2026-10-25, unaudited/8-K) — ตรวจซ้ำ 2026-11-27 (EDGAR เอง)**
-- รายได้ $115.84B · OI $77.52B · EPS $2.70 · FCF 4Q **+$148.72B (41.1%)** · ND/EBITDA **0.0135x** · P/E 16.04x @149.30 · mcap $3,598.1B
-- **10-Q Q3 FY2027 ยังไม่ยื่น ณ 2026-11-27 10:19Z** (submissions API: 10-Q ล่าสุด period 2026-07-26; ไม่มี NT 10-Q / 10-Q/A / Item 4.02) ⇒ disclosure probe/restatement **ตรวจไม่ได้ ไม่ใช่ผ่าน**
-- FCF margin 3 ปี FY2023 14.1% / FY2024 44.4% / FY2025 46.6% / FY2026 44.8% · จับตา commitments $366B + guarantees $108.5B @2026-07-26 · verdict **ตัดสินไม่ได้** (ข้อ 4 ประเมินเป็นเงินไม่ได้, เพดาน 5% = $179.9B)
+**finance · งบ Q3 FY2027 (2026-10-25, unaudited/8-K) — ตรวจซ้ำ 2026-12-02 10:16–10:21Z (EDGAR เอง)**
+- รายได้ $115.84B · OI $77.52B · EPS $2.70 · FCF 4Q **+$148.72B (41.1%)** · ND/EBITDA **0.0135x** · P/E **16.83x** @156.67 · mcap **$3,783.6B**
+- **10-Q Q3 FY2027 ยังไม่ยื่น ณ 2026-12-02 10:16Z** (browse type=10-Q: ล่าสุด 2026-08-26 · type=NT 10-Q: มีแต่ปี 2006 · 12b-25: ไม่พบ) ⇒ **ครบกำหนด 2026-12-04** · disclosure/restatement **ตรวจไม่ได้ ไม่ใช่ผ่าน**
+- จับตา capex $4.42B/ไตรมาส (FCF margin 59.5%→37.8%) · commitments $492B = 13.0% mcap · จีน+HK $7.88B/ไตรมาส (8.19%) · verdict **ตัดสินไม่ได้** (เพดาน 5% = $189.2B)
 - [[NVDA_fin_2027-Q3]] · [[trading-finance-moc]]
 <!-- agent:finance:end -->
 
