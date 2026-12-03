@@ -3,7 +3,7 @@ title: "SMCI — งบ 2027 Q1"
 type: source
 status: active
 created: 2026-11-20
-updated: 2026-11-27
+updated: 2026-12-03
 agent: finance
 ticker: SMCI
 period: 2027-Q1
@@ -95,5 +95,16 @@ F verdict: **ผ่าน** (ความมั่นใจกลาง) — ผ
 - **ไม่มีจำนวนเงิน/ข้อผูกพันชดเชยต่อ SMCI ในคำประกาศ** — ตัว settlement agreement เป็น confidential ⇒ ระบุได้แค่ "ไม่มีตัวเลขในเอกสาร public" ไม่ใช่ "ยืนยันว่าไม่มีค่าชดเชย"
 - ผลต่อเกต: **ไม่เข้าข้อ 4** ของงาน DAILY-2026-12-01 (ไม่ใช่ impairment, ไม่ใช่ข้อ 3)
 - แหล่ง: federalregister.gov/api/v1/documents/2026-23863.json + full_text (เปิด 2026-12-01 10:17Z) · รายงานเต็ม `reports/finance/2026-12-01-SMCI.md`
+
+[[SMCI]] · [[trading-finance-moc]]
+
+## อัปเดต 2026-12-03 (EDGAR 10:15:58Z + Federal Register 10:16:32Z)
+
+- **ITC 337-TA-1523 ยุติทั้งคดีเพราะ settlement Netlist–Micron** — 91 FR 75872 (24 พ.ย. 2026, FR Doc 2026-23863, โหวต 19 พ.ย., ALJ Order No. 5 ลง 27 ต.ค.): *"terminate the investigation in its entirety due to settlement"* · SMCI/HP/Lenovo **ไม่ใช่คู่สัญญา settlement** และ *"Netlist is effectively withdrawing the complaint as to them"* ⇒ **ไม่มีค่าชดเชย/ข้อผูกพันเป็นเงินต่อ SMCI ที่ระบุ** (monetary/royalt = 0 hit) ⇒ ไม่เข้าข้อ 4 จาก ITC
+- **Doc 60 (N.D. Cal. 5:26-cv-04775-JSC) เข้าถึงไม่ได้** — CourtListener API 401/403 + หน้าเว็บจริง CloudFront 403 + PACER ต้องมีบัญชีเสียเงิน ⇒ **ข้อ 4 ตรวจไม่ได้ (ไม่ใช่ผ่าน)**
+- **ราคา 25.58 = ปิด 2026-12-02** ⇒ mcap **$16.86B** (659,227,367 หุ้น) · **P/E 5.45x** = 25.58 ÷ EPS TTM 4.69 · **EV/EBITDA 3.95x** · **เพดาน 5% mcap = $843M**
+- purchase commitments **$33.3B = 197.5% ของ mcap** (notes/off-BS) · ลูกค้ารายเดียว **44.0%** (FQ1 FY27) · ND/EBITDA **0.371x** (1.287x incl preferred) · FCF TTM **−$6,497.6M** (3/4 ไตรมาสลบ)
+- ถ้าลือ Oracle ยกเลิก rack $1.1–1.4B ยืนยันได้ = **6.5–8.3% mcap** ⇒ ตกข้อ 4 (ยังไม่ใช่ fact)
+- verdict รอบ 2026-12-03: **ตัดสินไม่ได้** — ไม่ตกข้อ 3/5, ข้อ 4 ตรวจไม่ได้
 
 [[SMCI]] · [[trading-finance-moc]]

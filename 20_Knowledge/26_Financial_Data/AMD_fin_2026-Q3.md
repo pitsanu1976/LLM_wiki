@@ -3,7 +3,7 @@ title: "AMD — งบ 2026 Q3"
 type: source
 status: active
 created: 2026-11-23
-updated: 2026-11-27
+updated: 2026-12-03
 agent: finance
 ticker: AMD
 period: 2026-Q3
@@ -120,3 +120,13 @@ tags:
 - verdict **พื้นฐานไม่ถูกทำลาย** (มั่นใจ กลาง) — upper bound damage 1.153% ของ mcap $672.5B ($7.75B revenue จีน+HK FY2025 = 22.38%)
 
 รายงานรอบ: `workspace/reports/finance/2026-11-27-AMD.md`
+
+## อัปเดต 2026-12-03 (ตรวจ EDGAR เอง 10:15:58Z)
+
+- **filing ล่าสุดยังเป็น S-3ASR 2026-11-23** (resale ไม่มี proceeds) — ไม่มี ATM/prospectus supplement/8-K ใหม่ ⇒ guidance Q4-2026 (~$17B ±3%, non-GAAP GM ~55%, 8-K 2026-11-03 acc 0000002488-26-000188) **ยังไม่ถูกถอน**
+- **ราคา 457.75 = ปิด 2026-12-02** ⇒ mcap **$758.18B** (1,656,317,509 หุ้น) · **P/E 99.51x** = 457.75 ÷ EPS TTM 4.60 · **EV/EBITDA 69.45x** = (758.18 + 7.079 − 7.404) ÷ 10.913 · **เพดาน 5% mcap = $37.91B**
+- worst case รายได้จีน+HK (22.38% ของ FY2025 = $7,752M) = **1.02% mcap**; GP at risk 0.55% ⇒ ไม่ตกข้อ 4
+- FCF margin Q3-2026 **4.1%** (554 ÷ 13,377) · inventory **11,463 (+35.4% QoQ)** · goodwill **25,470** ไม่มี impairment ประกาศ (annual test อยู่ Q4)
+- verdict รอบ 2026-12-03: **พื้นฐานไม่ถูกทำลาย (เท่าที่ตรวจได้)** · ตรวจไม่ได้: ตัวเลขความเสียหายจริง, จีนระดับไตรมาส, note หนี้ที่อธิบาย LT debt +4,728
+
+[[AMD]] · [[trading-finance-moc]]

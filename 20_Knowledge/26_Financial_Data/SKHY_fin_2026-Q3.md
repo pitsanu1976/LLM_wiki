@@ -3,7 +3,7 @@ title: "SKHY — งบ 2026 Q3"
 type: source
 status: active
 created: 2026-11-20
-updated: 2026-11-27
+updated: 2026-12-03
 agent: finance
 ticker: SKHY
 period: 2026-Q3
@@ -93,3 +93,14 @@ F verdict: **ตัดสินไม่ได้** (ความมั่นใ
 - verdict **ตัดสินไม่ได้** (ขาด FCF รายไตรมาส + ตัวเลขค่าเสียหายคดี antitrust)
 
 รายงานรอบ: `workspace/reports/finance/2026-11-27-SKHY.md`
+
+## อัปเดต 2026-12-03 (EDGAR 10:15:58Z + เปิด 6-K 11-27/12-01 ซ้ำ)
+
+- **EDGAR ไม่มี 20-F เลย (51/51 filing = 6-K/6-K-A/13G/13D/424B4/EFFECT)** แม้หน้า 6-K จะทำเครื่องหมาย Form 20-F ☒ (ยื่นแบบ exempt Rule 12g3-2(b)) ⇒ **เอกสารที่ขาด = 사업보고서 FY2025 (audited) · 분기보고서 Q3-2026 (2026-09-30) · 감사보고서** จาก **DART (dart.fss.or.kr)** — ติดที่ต้องใช้ session/POST หรือ OpenDART API key
+- **6-K 2026-11-27 (acc 0001193125-26-479067) = Clarification เรื่อง Solidigm ลงทุน ~₩60T (โรงงาน NAND สหรัฐ)** *"no matters have been determined"* — **ไม่ใช่ buyback** ⇒ ตัวเลข **700,000 หุ้น/วัน ไม่มีต้นฉบับ** · ที่ยืนยันได้ = **max daily 1,492,000 หุ้น / 14,920,000 หุ้น / ₩20.0077T / 2026-10-29→2027-01-28** (6-K 2026-10-28) · **วงเงินเหลือ ~₩13.4T ยืนยันไม่ได้**
+- **6-K 2026-12-01 = DRAM fab Ohio**: *"neither pursued nor made any decision"* ⇒ ไม่มี capex ก้อนใหม่ที่ประกาศ ⇒ สมมติฐาน capex ข้อ 1 ไม่เปลี่ยน
+- net cash **₩99T @2026-09-30** (6-K 11-25) ⇒ net debt −₩99T ⇒ ผ่าน ≤2.5 เชิงเครื่องหมาย · EBITDA TTM / หนี้ครบ 12M / FCF = **หาไม่ได้** · P/E–P/B–EV/EBITDA = **หาไม่ได้** (ADS ratio 1:0.1 ยังไม่มีต้นฉบับ)
+- mcap ฐาน KRX **₩810.8T** (730,492,300 × ₩1,110,000 @2026-11-27 — ราคา KRX ไม่ได้ดึงรอบนี้) · เพดาน 5% **₩40.54T**
+- verdict รอบ 2026-12-03: **ตัดสินไม่ได้ — ขาดงบตรวจสอบ (DART) + ADS ratio**
+
+[[SKHY]] · [[trading-finance-moc]]
