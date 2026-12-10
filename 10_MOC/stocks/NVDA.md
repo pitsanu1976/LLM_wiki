@@ -82,12 +82,12 @@ related:
 
 ## 💰 Financial
 <!-- agent:finance:begin -->
-**finance · งบ Q3 FY2027 (2026-10-25, unaudited / 8-K) — ตรวจ EDGAR เองซ้ำ 2026-12-09 10:18Z**
-- Revenue $115.84B · GM 74.8% · EPS $2.70 · FCF 4Q **+$148.67B (41.1%)** · ND/EBITDA **0.0135x** · P/E **13.95x** @129.86 · mcap **$3,129.63B** · เพดาน 5% = **$156.48B**
-- **10-Q Q3 FY2027 ยังไม่ยื่น ณ 10:18Z (วันครบกำหนดผ่อนผัน)** · NT 10-Q มี **ฉบับเดียว** (ไม่มีฉบับ 2 = ยังไม่ delinquency) · ไม่มี 8-K 4.02
-- **NT ถอน PwC's ICFR report ด้วย** + "Additional Reviews" การส่งมอบ controlled products ในไต้หวัน ⇒ ช่องทางที่อาจปรับรายได้ (ยังไม่ใช่ restatement)
-- จับตา inventory **$39.72B (+25.8% QoQ, +85.6% ใน 9M)** · CEO ลาออก 11-11 / กลับ 11-22 (สอบสวนยังเดิน) · verdict **ตัดสินไม่ได้** (ข้อ 4 ประเมินเป็นเงินไม่ได้)
-- [[NVDA_fin_2027-Q3]] · [[trading-finance-moc]] · รายงาน: `workspace/reports/finance/2026-12-09-NVDA.md`
+**finance · งบ Q3 FY2027 (2026-10-25, unaudited / 10-Q ยื่นแล้ว) — ตรวจ EDGAR เอง 2026-12-10 10:20Z**
+- 10-Q acc `0001045810-26-000101` accepted **2026-12-09T21:41:29Z** · **ไม่มี restatement** ("did not result in a misstatement of previously issued … financial statements") · ที่ถูกถอนคือ ICFR ของ management ณ 2026-01-25 + **รายงาน PwC ส่วน ICFR** + disclosure controls ของ 10-Q งวด 2026-04-26/07-26
+- Revenue **$115.84B** · GM **74.84%** · OI $77.52B · FCF 4Q **+$148.72B (41.1%)** · ND/EBITDA **0.0135x** · P/E **14.09x** @132.82 · mcap **$3,187.68B** · เพดาน 5% = **$159.38B**
+- จับตา: **ค่าปรับ export control ไต้หวัน "cannot estimate … could be material"** (ข้อ 4/6 ประเมินเป็นเงินไม่ได้) · impairment เงินลงทุน **$1,846M (0.058% mcap)** · AR +28.5% QoQ · ICFR ยัง remediated ไม่ได้
+- verdict **พื้นฐานไม่ถูกทำลาย** (กลาง) — เปลี่ยนจาก "ตัดสินไม่ได้" ของ 12-09 เพราะ 10-Q ยื่นแล้วและงบไม่ถูกแก้
+- [[NVDA_fin_2027-Q3-10Q]] · [[NVDA_fin_2027-Q3]] · [[trading-finance-moc]] · รายงาน: `workspace/reports/finance/2026-12-10-NVDA.md`
 <!-- agent:finance:end -->
 
 ## 👑 Decision
