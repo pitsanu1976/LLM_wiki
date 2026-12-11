@@ -83,12 +83,11 @@ related:
 
 ## 💰 Financial
 <!-- agent:finance:begin -->
-**finance · งบ Q3 FY2027 (2026-10-25, unaudited / 10-Q ยื่นแล้ว) — ตรวจ EDGAR เอง 2026-12-10 10:20Z**
-- 10-Q acc `0001045810-26-000101` accepted **2026-12-09T21:41:29Z** · **ไม่มี restatement** ("did not result in a misstatement of previously issued … financial statements") · ที่ถูกถอนคือ ICFR ของ management ณ 2026-01-25 + **รายงาน PwC ส่วน ICFR** + disclosure controls ของ 10-Q งวด 2026-04-26/07-26
-- Revenue **$115.84B** · GM **74.84%** · OI $77.52B · FCF 4Q **+$148.72B (41.1%)** · ND/EBITDA **0.0135x** · P/E **14.09x** @132.82 · mcap **$3,187.68B** · เพดาน 5% = **$159.38B**
-- จับตา: **ค่าปรับ export control ไต้หวัน "cannot estimate … could be material"** (ข้อ 4/6 ประเมินเป็นเงินไม่ได้) · impairment เงินลงทุน **$1,846M (0.058% mcap)** · AR +28.5% QoQ · ICFR ยัง remediated ไม่ได้
-- verdict **พื้นฐานไม่ถูกทำลาย** (กลาง) — เปลี่ยนจาก "ตัดสินไม่ได้" ของ 12-09 เพราะ 10-Q ยื่นแล้วและงบไม่ถูกแก้
-- [[NVDA_fin_2027-Q3-10Q]] · [[NVDA_fin_2027-Q3]] · [[trading-finance-moc]] · รายงาน: `workspace/reports/finance/2026-12-10-NVDA.md`
+**finance · งบ Q3 FY2027 (2026-10-25, unaudited / 10-Q) — ตรวจ EDGAR เองรอบ 2026-12-11 10:2xZ (ยืนยันซ้ำ)**
+- 10-Q acc `0001045810-26-000101` accepted **2026-12-09T21:41:29Z** · 8-K คู่ `…000100` เป็น **Item 5.02** (ไม่ใช่ 2.02) · **ไม่มี restatement** ("did not result in a misstatement of previously issued … financial statements")
+- Revenue **$115.84B** · GM **74.82%** · OI **$77.52B** · NI $65.29B · FCF 4Q **+$148.72B (41.11%)** · ND/EBITDA **0.0135x** · P/E **13.32x** @125.57 (2026-12-10) · P/B 11.30x · mcap **$3,013.68B** · เพดาน 5% = **$150.68B**
+- จับตา: **material weaknesses + ถอนความเชื่อถือข้อสรุป ICFR/PwC เดิม** (ยังไม่ remediated, ไม่มีกรอบเวลา) · ค่าปรับ export control "cannot estimate … could be material" · **guidance Q4 $130.0B ±3% ยังไม่ยืนยันจากต้นฉบับ** (ไม่พบ 8-K 2.02) · Form 144 CFO ขาย 34,912 หุ้น ($4.38M = 0.000145% mcap)
+- ไฟล์เต็ม: `hermes-stock-team/workspace/reports/finance/2026-12-11-NVDA.md`
 <!-- agent:finance:end -->
 
 ## 👑 Decision
