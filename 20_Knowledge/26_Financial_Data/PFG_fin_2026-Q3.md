@@ -1,0 +1,58 @@
+---
+title: "PFG — งบ 2026 Q3"
+type: source
+status: active
+created: 2026-12-14
+updated: 2026-12-14
+agent: finance
+ticker: PFG
+period: 2026-Q3
+tags:
+  - finance/earnings
+  - ticker/PFG
+---
+
+# PFG (Principal Financial Group) — งบ 2026 Q3
+
+**งวด:** Q3-2026 สิ้นสุด 2026-09-30 · **สถานะ:** **unaudited** (10-Q, filed 2026-10-29, acc `0001104659-26-120103`) · อ้างอิง audited ล่าสุด = 10-K FY2025 (period 2025-12-31, acc `0001104659-26-017031`)
+**ราคาอ้างอิง:** close **89.64** แท่ง 2026-12-11 (SIP, leader-calc) · รายงานเต็ม: `workspace/reports/finance/2026-12-14-PFG.md`
+
+## ตัวเลขหลัก
+
+| รายการ | ค่า | งวด | แหล่ง |
+|---|---|---|---|
+| รายได้ TTM | 16,628.0 M$ | Q4-25..Q3-26 | calc FY25 − 9M25 + 9M26 |
+| กำไรสุทธิ TTM | 1,976.9 M$ | เดียวกัน | calc |
+| Net margin TTM | 11.89% (Q4-25 11.3 → Q1-26 12.0 → Q2-26 10.3 → Q3-26 13.7) | ตามงวด | calc |
+| EPS diluted TTM | 8.98 | เดียวกัน | calc 5.25−2.95+6.68 |
+| Total debt | 4,503.8 M$ (ST 177.6 + LT 4,326.2) | 2026-09-30 | 10-Q |
+| Cash | 4,450.7 M$ | 2026-09-30 | 10-Q |
+| Net debt | 53.1 M$ | 2026-09-30 | calc |
+| D/E (บริษัทระบุ) | 38% (จาก 33% ณ 2025-12-31) | 2026-09-30 | 10-Q |
+| Holding-co liquidity | 2,043.4 M$ | 2026-09-30 | 10-Q MD&A |
+| P/E / P/B | 9.98 / 1.61 | ราคา 2026-12-11 | calc |
+| Market cap | 19,037.4 M$ | 2026-12-11 | calc 212,376,467 หุ้น × 89.64 |
+
+## Valuation detail (ตัวตั้ง/ตัวหาร)
+- **P/E 9.98** = ราคา 89.64 (2026-12-11) / EPS TTM 8.98 (Q4-25..Q3-26 จาก 10-K FY2025 + 10-Q Q2/Q3-2026)
+- **P/B 1.61** = 89.64 / BVPS 55.54 (equity 11,816.3 M$ ÷ 212.766 M หุ้น ณ 2026-09-30)
+- **EV/EBITDA: ไม่คำนวณ** — insurer ไม่มี EBITDA; ใช้ D/E 38% + debt/capital 27.6%
+
+## one-off items
+- FY2025 กำไร 1,185.1 M$ ต่ำกว่า 9M-2026 (1,459.9 M$) ⇒ มีรายการกดกำไรใน FY25/Q4-25 (517.0 M$ calc) — ยังไม่แยกบรรทัด
+- Q3-2026: ไม่พบ write-down/impairment เฉพาะกิจ
+
+## เหตุ cyber (8-K 12-11) — ข้อเท็จจริงจากฟอร์ม
+- 8-K `0001104659-26-136587` accepted 2026-12-11T21:56:38Z, report date 12-02, **Item 8.01+9.01** → *"the Company believes that its rapid response efforts successfully contained the suspicious activity"* · *"does not believe the incident has had, or is reasonably likely to have, a material impact"* · **ไม่ระบุวันคืนระบบครบ · ไม่ระบุขอบเขตข้อมูลที่ถูกเข้าถึง · ไม่มี Item 1.05**
+- 8-K `0001104659-26-136606` accepted 2026-12-11T22:21:02Z, report date 12-09, **Item 8.01** → credit facility amendment: $900M เดิม **คงวงเงินรวม** แบ่ง Tranche A $450M (Principal Life เท่านั้น) + Tranche B $450M (PLIC/Company/PFSI) เป็น backstop ของ **CP program $450M** ของ PFSI (ยังไม่ออกตั๋ว) ⇒ ไม่ใช่ refinance/ไม่ใช่วงเงินใหม่
+
+## ความเสี่ยงเชิงงบ
+1. งบล่าสุด (9-30) อยู่ก่อนเหตุ 2 เดือน → ไม่มี accrual/ค่าใช้จ่ายฟื้นฟูในงบใด ๆ
+2. D/E 33%→38% ใน 9 เดือน (ใช้ leverage เพิ่มก่อนเหตุ)
+3. เงินปันผลจาก Principal Life 740.2 M$ (9M-26) โดย 232.0 M$ เป็น extraordinary ต้องอนุมัติ regulator
+4. OCF แกว่ง (187.1 → 2,077.4 → 1,526.7 M$) — FCF ไม่มีความหมายกับ insurer
+
+## Verdict (finance)
+**พื้นฐานไม่ถูกทำลาย · ความมั่นใจ กลาง** — ตัวเลขถึง 9-30 แข็ง, บริษัทระบุไม่ material และไม่ยื่น 1.05; แต่ไม่มีตัวเลขความเสียหายจากแหล่งใดเลย ⇒ เปลี่ยน verdict ได้ถ้ามี 8-K Item 1.05, disclosure PII หลุดวงกว้าง, คำฟ้องเป็นตัวเลข, หรือค่าใช้จ่าย Q4 > ~350 M$ (1.8% mcap)
+
+Links: [[PFG]] · [[trading-finance-moc]]
