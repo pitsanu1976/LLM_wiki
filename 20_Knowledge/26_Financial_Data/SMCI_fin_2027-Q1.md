@@ -118,3 +118,15 @@ F verdict: **ผ่าน** (ความมั่นใจกลาง) — ผ
 รายงานรอบ: `workspace/reports/finance/2026-12-09-SMCI.md`
 
 [[SMCI]] · [[trading-finance-moc]]
+
+## อัปเดต 2026-12-15 (PRE 14A ใหม่ 12-14 + EDGAR เอง 10:2xZ)
+- **PRE 14A `0001375365-26-000028` accepted 2026-12-14T22:14:04Z** (`smci-20261214.htm`) — อ่านเต็ม: **0 hits** Morpheus/short report/short seller ⇒ ไม่มีคำชี้แจงเรื่อง short report 12-10
+- **ใหม่เชิงลบ (1):** ค่าธรรมเนียม BDO รวม *"BDO's review of our internal investigation matters and external legal fees in connection with one or more government investigations"* ⇒ internal + government investigation ≥1 กรณี (ไม่ระบุหน่วยงาน/จำนวนเงิน)
+- **ใหม่เชิงลบ (2):** *"The Company did not achieve full remediation of material weakness with clean internal controls opinion"* (FY2026)
+- **ใหม่ (3):** ข้อเสนอเพิ่ม authorised shares **1.0B → 1.75B** · Annual Meeting 2027-02-04 · ratify BDO FY2027 · FY2026 diluted EPS **$3.26** (จาก $1.68), GM 10.8% (จาก 11.1%), inventory reserve 0.48% (จาก 1.06%) · Wally Liaw ลาออก มี.ค. 2026
+- ราคา close 2026-12-14 **21.20** ⇒ mcap **13.98 B$** · P/E **3.82x** · P/B 0.87x · เพดาน 5% = **0.70 B$** · ข้อ 1 **ยังไม่ผ่าน** (FCF TTM −6,497.7 M$ / −12.03%, ติดลบ 4/4) · ข้อ 2 ผ่าน (0.368x, incl pref 1.266x)
+- verdict: **ไม่ถูกทำลาย (คุณภาพกำไรต่ำ) · กลาง** — ลดน้ำหนักจากข้อมูล PRE 14A แต่ไม่เปลี่ยนสถานะ
+
+รายงานรอบ: `workspace/reports/finance/2026-12-15-SMCI.md`
+
+[[SMCI]] · [[trading-finance-moc]]

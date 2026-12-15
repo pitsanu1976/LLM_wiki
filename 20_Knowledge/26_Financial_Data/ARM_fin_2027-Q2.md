@@ -102,3 +102,13 @@ FCF margin 3 ปี: FY2024 30.9% · FY2025 4.4% · FY2026 19.9%
 รายงานรอบ: `workspace/reports/finance/2026-12-09-ARM.md`
 
 [[ARM]] · [[trading-finance-moc]]
+
+## อัปเดต 2026-12-15 (ตรวจ EDGAR เอง 10:2xZ · EDGAR window 12-14 21:00Z → 12-15 10:50Z)
+- **ไม่มี 6-K/8-K ใหม่** ในหน้าต่าง (ล่าสุด 2026-11-23) ⇒ verdict เดิม **ไม่ถูกทำลาย · กลาง**
+- ราคา close 2026-12-14 **151.90** (จำนวนหุ้น 1,064,055,252 @2026-03-31) ⇒ mcap **161.63 B$** · **P/E 172.7x** (÷NI TTM 936 M$) · **P/B 17.79x** · **EV/EBITDA 165.1x** · เพดาน 5% = **8.08 B$**
+- FCF TTM 1,026 M$ (24.30%) ผ่าน · net cash 3,621 M$ (ไม่มีหนี้ → ND/EBITDA null) · guidance **ตรวจไม่ได้**
+- related-party 1,499 M$ / 30% **ยังไม่ re-verify รอบนี้** · revenue-at-risk 0.93% ของ mcap (profit-at-risk ประเมินไม่ได้) · Hunterbrook ฉบับถัดไป **2026-12-17 ยังไม่เผยแพร่**
+
+รายงานรอบ: `workspace/reports/finance/2026-12-15-ARM.md`
+
+[[ARM]] · [[trading-finance-moc]]
