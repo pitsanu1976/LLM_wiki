@@ -3,10 +3,10 @@ title: "stock_decision.md"
 type: source
 status: active
 agent: leader
-created: 2026-12-15
-updated: 2026-12-15
-source_mtime: 2026-12-15 11:00 UTC
-source_sha256: da830aaf8f11dac8
+created: 2026-12-16
+updated: 2026-12-16
+source_mtime: 2026-12-16 10:59 UTC
+source_sha256: f0f8863e3e0a819b
 tags:
   - source/feed
   - domain/trading
@@ -15,7 +15,7 @@ related:
 source: "workspace/ingest/stock_decision.md"
 ---
 
-> 🔁 สำเนาอัตโนมัติจาก `workspace/ingest/stock_decision.md` (mtime 2026-12-15 11:00 UTC) — **ห้ามแก้ด้วยมือ** ระบบเขียนทับจากต้นฉบับ
+> 🔁 สำเนาอัตโนมัติจาก `workspace/ingest/stock_decision.md` (mtime 2026-12-16 10:59 UTC) — **ห้ามแก้ด้วยมือ** ระบบเขียนทับจากต้นฉบับ
 > ตาราง DEC-* — ผลตัดสินต่อชื่อ
 
 # Stock Decision Log
@@ -964,3 +964,31 @@ source: "workspace/ingest/stock_decision.md"
 - **AMD:** ชื่อเดียวที่ S-trigger ใกล้พอจับตา (1.18×A) แต่ **เกต 1 หมดพลังหลังปิด 12-17** ⇒ ถ้าไม่วิ่งภายใน 2 เซสชัน เคสนี้จบ
 - **SMCI:** เอกสาร PRE 14A เพิ่มหลักฐานว่า internal + government investigation ยังเดินอยู่ ⇒ ผมลดความมั่นใจ F แต่ไม่ตกเกต 3
 - **ภาพรวม:** 23 รอบ · 0 ELIGIBLE · 0 ไม้ · equity ไม่ขยับตั้งแต่ 2026-11-02 · **ศุกร์ 12-18 = รีวิวตัดสิน — ถ้าราคานิ่ง watchlist เหลือ 1 ชื่อ และผมจะเสนอเลิกใช้ (จ)**
+
+## รอบ DAILY-2026-12-16 (WATCHLIST BUILDER · รอบที่ 24 · แท่งปิด 2026-12-15 · 0 ELIGIBLE · 2 TRIGGERED [B] · watchlist 5→5)
+
+| decision_id | round | date | stock | news_id | finance_id | tech_id | N | F | T | avg | ผลคัด | ตกเพราะ | verdict | plan_id | finance easy exp | revision_of |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| DEC-20261216-01 | DAILY-2026-12-16 | 2026-12-16 | AMD | MISSING | MISSING | MISSING | — (ขา 1D + dd20 ยังผ่าน) | — | — | — | WATCH | **T-trigger 0 · เกต 3 ✓ ครั้งแรก · เกต 4/5 ตก** · anchor ใหม่ **426.25** (12-15 แท่งกลับตัว 3/3: close 415.79 > open 410.59 · CIR 53.6% · close > 408.50) ⇒ close 415.79 < 426.25 = 0.349×A · vol ≥ **35,427,593** · hurdle โครงสร้าง 438.98 · **hl 0** (lower low 403.6879) · **เกต 3 risk@close 1.516×A ✓** · **เกต 4 R:R 1.534 ✗** · **เกต 5 reward 2.32×A ✗** · เกตว่าง E_min 415.3241 > E_max 407.3220 (−8.0021) · **MA200 447.9372 > E_max +10.0%** · dd20 −25.08% ✓ + ขา 1D 12-04 (−8.01%) **ผ่านถึงปิด 12-17 · นิ่ง = หลุดปิด 12-18** (−15.62%) · S-trigger +7.73% = 1.07×A | WATCH | — | F ไม่ถูกทำลาย (กลาง) · ATR 29.9494 (7.20%) · 12-15: Form 4 ×2 (ขาย 7,500 หุ้น 3.17 M$ · gift 35,000) + 144 ×2 (≈20.5 M$) · ไม่ใช่ imagery · mcap 681.93 B$ | — |
+| DEC-20261216-02 | DAILY-2026-12-16 | 2026-12-16 | PFG | MISSING | MISSING | MISSING | — (ขา 1D 12-10/12-11) | — | — | — | **TRIGGERED ([B])** | **hl_streak 2 ⇒ T เกิดใต้ [B]** · 12-14 89.6041 > 89.06 (0.138×A) → 12-15 93.13 > 89.6041 (0.892×A) · **ไม่ใช่ price trigger** (anchor 97.06 = +4.12% = 0.972×A) · vol ≥ max(1,640,269, ธง B **2,845,952**) · **เกต 3 1.053×A ✗ · เกต 4 R:R 1.664 ✗ · เกต 5 reward 2.50×A ✗** · เกตว่าง 94.9883/93.8370 (−1.1513) · **MA200 105.9175 > E_max +12.9%** · dd20 −17.46% ✗ ⇒ ขา 1D 12-10 (−8.71%) + 12-11 (−8.63%) ผ่านถึงปิด 12-23/12-24 · volR 2.0013 (แท่งลง CIR 2.6%) | WATCH | — | **8-K 12-15 22:23:45Z acc `0001104659-26-137427` Items 5.04+8.01+9.01 (ไม่มี 1.05): blackout 3–15 ธ.ค. สิ้นสุด · ลูกค้าเข้าใช้ได้บางส่วน · ยัง restore ไม่ครบ · "contained"/"not material" (ไม่มีตัวเลข) · ยัง investigate · EX-99.1: D&O blackout "ending date not yet known"** · F ไม่ถูกทำลาย (กลาง) · ชั้นเตือน 93.13 · invalidation 89.06 (ชั้น 2 84.95) | — |
+| DEC-20261216-03 | DAILY-2026-12-16 | 2026-12-16 | SMCI | MISSING | MISSING | MISSING | — (ขา dd20 เท่านั้น) | — | — | — | WATCH | **T-trigger 0 · เกต 3/4/5 ตก** · close **21.09** < anchor **24.0923** (H 12-10) = **1.880×A** · volR 0.6217 · **hl 0 (ll 4: 21.06 < 21.18)** · vol ≥ **36,519,586** · เกตว่าง 23.1593/21.9590 (−1.2003) · risk@close **0.204×A** ⇒ เกต 3 ตก · reward 1.77×A ⇒ เกต 5 ตก · **dd20 −21.13% ✓ (close 21.09 ≤ 21.392) — เกต 1 แข็งแรงสุดในกลุ่ม (ไม่หลุดสัปดาห์นี้)** · **stop = invalidation 20.7638 ระดับเดียวกัน** (buffer 0.204×A = ใน noise) · **MA200 31.6941 > E_max +44.3%** · S-trigger +50.3% (slope20 −2.54%) | WATCH | — | F "ไม่ถูกทำลาย (คุณภาพกำไรต่ำ)" กลาง ↓ · ATR 1.5970 (7.57%) · ไม่มีเอกสารใหม่ (ล่าสุด PRE 14A 12-14) · FCF TTM −6,497.7 (ลบ 4/4) | — |
+| DEC-20261216-04 | DAILY-2026-12-16 | 2026-12-16 | ARM | MISSING | MISSING | MISSING | — (ขา 1D 12-04 เท่านั้น) | — | — | — | **TRIGGERED ([B])** | **hl_streak 2 ⇒ T เกิดใต้ [B]** (แก้ตัวเลข leader รอบ 12-15 = 1 → **2**) · 12-11 low 148.6901 → 12-14 151.58 (0.250×A) → 12-15 154.16 (0.223×A) · **ไม่ใช่ price trigger** (anchor **162.8275** = +4.08% = 0.553×A) · vol ≥ **5,763,920** · volR 0.7818 (CIR 26.3% = rejection ที่ยอด) · **เกต 3 1.115×A ✗ · เกต 4 R:R 1.015 ✗ · เกต 5 reward 1.52×A ✗** · เกตว่าง 160.8914/153.1700 (−7.7214) · **MA200 237.5309 > E_max +55.1%** · dd20 −18.37% ✗ ⇒ เหลือขา 1D 12-04 (−10.15%) **ผ่านถึงปิด 12-17 · นิ่ง = หลุดปิด 12-18** (−15.83%) · **12-17 = Hunterbrook special investigation ฉบับถัดไป** | WATCH | — | F ผ่านแบบมีเงื่อนไข (คุณภาพกำไร) · ATR 11.5609 (7.39%) · ไม่มีเอกสารใหม่ (ล่าสุด 6-K 11-23) · related-party $1,499M = 30.5% รายได้ · invalidation 143.55 (ชั้นเตือน 154.16) | — |
+| DEC-20261216-05 | DAILY-2026-12-16 | 2026-12-16 | NVDA | MISSING | MISSING | MISSING | — (คง 2) | — | — | — | **INVALIDATED (ยืนยัน 2/2)** | close **119.22** (−3.56%) ⩽ floor **124.50** = **close ใต้แท่งที่ 2 ติด** (12-14 123.62 + 12-15 119.22) ⇒ INVALIDATED ยืนยัน · **lo20 ใหม่ 119.11** → B 123.54→119.11 · anchor 128.92 = +8.1% · volR 0.9213 · เกตว่าง 130.6955/129.5880 (−1.1075) · เกต 3 0.014×A ✗ · เกต 4 R:R 2.256 ✓ · เกต 5 3.38×A ✗ · MA200 199.6506 > E_max +54.1% · ไม่เปิดเคสใหม่ | REJECT | — | 10-Q ยื่น 12-09 (ไม่ restate) · F ไม่ถูกทำลาย (กลาง) · ไม่มี 8-K/NT ใหม่ (Form 144 12-14 21:26:08Z) · dd20 −30.48% | — |
+
+**หมายเหตุรอบ DAILY-2026-12-16 (WATCHLIST BUILDER §10 · ไม่เทรด ไม่คำนวณ size · รอบที่ 24):**
+- **โหมด WATCHLIST BUILDER — 0 ออเดอร์ · ไม่คำนวณ size · ไม่ตั้ง armed level · ไม่เรียก `alpaca_order.py`** · equity **$993.69** · positions 0 · cash 100% ≥ reserve $198.74 · risk_used 0.00%
+- **แท่งปิดล่าสุด 2026-12-15 (อังคาร · SIP ที่ผมดึงเอง 10:56Z):** AMD **415.79** (+1.78%, volR 0.6781) ATR 29.9494 (7.20%) dd20 −25.08% ‖ SMCI **21.09** (−0.52%, volR 0.6217) ATR 1.5970 dd20 −21.13% ‖ ARM **156.44** (+2.99%, volR 0.7818) ATR 11.5609 dd20 −18.37% ‖ PFG **93.22** (−0.96%, volR 2.0013) ATR 3.9522 dd20 −17.46% ‖ NVDA **119.22** (−3.56%) ATR 7.7237 dd20 −30.48% · **SMH 409.58 (−1.28%)** · ตรงกับ tech ทุกช่อง 4 ชื่อ
+- **มติ 1 — T-trigger [B] ยิงครั้งแรก:** ARM · PFG hl_streak 2 ⇒ TRIGGERED (structure trigger) · **ไม่ใช่ ELIGIBLE** (เกต 3/4/5 ตกทั้งคู่ · price ยังไม่ confirm) · leader ruling ใช้ [B] ทางการ · แก้ ARM hl_streak 12-15: 1 → **2**
+- **มติ 2 — AMD เกต 3 ผ่านครั้งแรก (1.516×A)** แต่เกต 4 (1.534) และเกต 5 (2.32×A) ตก · ช่วง 3+4 = −8.0021 · anchor ใหม่ 426.25
+- **มติ 3 — NVDA INVALIDATED ยืนยัน 2/2 closes ใต้ 124.50** · lo20 ใหม่ 119.11
+- **มติ 4 — PFG 8-K 12-15 22:23:45Z** (5.04+8.01+9.01 · ไม่มี 1.05): blackout ลูกค้าสิ้นสุด · D&O blackout ยังไม่มีวันสิ้นสุด (EX-99.1) · ยัง investigate ⇒ **ไม่ใช่ปิดเคส** · ชั้นเตือน 93.13
+- **มติ 5 — ปฏิทินกิน watchlist:** นิ่ง ⇒ AMD/ARM เกต 1 ผ่านถึงปิด **12-17** หลุดปิด **12-18** · PFG หลังปิด **12-24** · SMCI ไม่หลุด ⇒ **หลังปิด 12-18 เหลือ SMCI ชื่อเดียว**
+- **0 ELIGIBLE · 24 รอบติด · ชื่อใหม่ 0/6–8** (IBRX/ABSI/GRAL/VIRT/WRBY/ACI/CSTE ตกเกต 2/3/ADV) · HBAN CLOSED คงเดิม (8-K 12-15 = ปันผล preferred)
+- **ไม่แตะ** `ingest/trade_planning.md` · `ingest/manual_stops.json` · **0 ออเดอร์**
+- memo `reports/leader/2026-12-16-DAILY.md` · calc `data/2026-12-16-leader-watchcalc.json` + `data/2026-12-16-gate.json` (`scripts/leader_gate_r24.py`) + `data/2026-12-16-dd20roll.json` (`scripts/leader_roll_r24.py`) · `ingest/watchlist_contrarian.md` (rewrite · 5 ชื่อ) · `shared/portfolio.md`
+
+**Leader comments (รอบ 24):**
+- **ARM · PFG:** trigger ที่เกิดเป็น "structure" (higher low) ไม่ใช่ราคา — ทั้งคู่ยังปิดใต้ anchor ~4% และเกต 3 ยังตก ⇒ เป็นสัญญาณเฝ้า ไม่ใช่ดีล · close ใต้ชั้นเตือน (154.16 / 93.13) = hl reset ทันที
+- **AMD:** เกต 3 ผ่านได้เพราะราคาเด้ง — แต่ผ่านเกต 3 แล้วดันเจอเกต 4/5 ที่ขัดกันเอง ⇒ ยืนยันว่าโหมดนี้ติดเชิงพีชคณิต ไม่ใช่ติดที่คุณภาพชื่อ
+- **NVDA:** เคสปิด 2/2 closes — เก็บเป็น INVALIDATED ไม่เปิดใหม่เว้น imagery ใหม่
+- **ภาพรวม:** 24 รอบ · 0 ELIGIBLE · 0 ไม้ · equity ไม่ขยับตั้งแต่ 2026-11-02 · **ศุกร์ 12-18 = รีวิว 4 สัปดาห์ — ข้อเสนอ (จ) เลิกใช้**
