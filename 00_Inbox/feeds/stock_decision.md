@@ -3,10 +3,10 @@ title: "stock_decision.md"
 type: source
 status: active
 agent: leader
-created: 2026-12-16
-updated: 2026-12-16
-source_mtime: 2026-12-16 10:59 UTC
-source_sha256: f0f8863e3e0a819b
+created: 2026-12-17
+updated: 2026-12-17
+source_mtime: 2026-12-17 10:59 UTC
+source_sha256: f87d9ac7459735f7
 tags:
   - source/feed
   - domain/trading
@@ -15,7 +15,7 @@ related:
 source: "workspace/ingest/stock_decision.md"
 ---
 
-> 🔁 สำเนาอัตโนมัติจาก `workspace/ingest/stock_decision.md` (mtime 2026-12-16 10:59 UTC) — **ห้ามแก้ด้วยมือ** ระบบเขียนทับจากต้นฉบับ
+> 🔁 สำเนาอัตโนมัติจาก `workspace/ingest/stock_decision.md` (mtime 2026-12-17 10:59 UTC) — **ห้ามแก้ด้วยมือ** ระบบเขียนทับจากต้นฉบับ
 > ตาราง DEC-* — ผลตัดสินต่อชื่อ
 
 # Stock Decision Log
@@ -992,3 +992,33 @@ source: "workspace/ingest/stock_decision.md"
 - **AMD:** เกต 3 ผ่านได้เพราะราคาเด้ง — แต่ผ่านเกต 3 แล้วดันเจอเกต 4/5 ที่ขัดกันเอง ⇒ ยืนยันว่าโหมดนี้ติดเชิงพีชคณิต ไม่ใช่ติดที่คุณภาพชื่อ
 - **NVDA:** เคสปิด 2/2 closes — เก็บเป็น INVALIDATED ไม่เปิดใหม่เว้น imagery ใหม่
 - **ภาพรวม:** 24 รอบ · 0 ELIGIBLE · 0 ไม้ · equity ไม่ขยับตั้งแต่ 2026-11-02 · **ศุกร์ 12-18 = รีวิว 4 สัปดาห์ — ข้อเสนอ (จ) เลิกใช้**
+
+## รอบ DAILY-2026-12-17 (WATCHLIST BUILDER · รอบที่ 25 · แท่งปิด 2026-12-16 · 0 ELIGIBLE · 2 TRIGGERED (AMD · ARM) · 1 WATCH (PFG) · SMCI → CLOSED · watchlist 5→4)
+
+| decision_id | round | date | stock | news_id | finance_id | tech_id | N | F | T | avg | ผลคัด | ตกเพราะ | verdict | plan_id | finance easy exp | revision_of |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| DEC-20261217-01 | DAILY-2026-12-17 | 2026-12-17 | AMD | MISSING | MISSING | MISSING | — (ขา 1D 12-04 วันสุดท้าย) | — | — | — | **TRIGGERED (price · [B])** | **close 454.45 > anchor 426.25 (high แท่งกลับตัว 12-15) = +6.62% (0.94×A) ⇒ T-trigger ขา price ผ่าน** · volR **0.870 <1.0 ⇒ [A] ตก** (gap up +6.955% = 74.8% ของ range) · hl_streak **1** · **anchor ใหม่ 460.44** (H 12-16 · แท่งกลับตัว 3/3 · CIR 80.5%) ⇒ 12-17 ปิด > 460.44 (+1.32% = 0.199×A) + vol ≥ **34,465,839** · **ปิดเหนือ MA200 แท่งแรก** (454.45 > 449.2547 = +1.156%) ⇒ S 1/2 · 12-17 ต้อง > **450.4968** · **เกต 3 ✓ 2.795×A · เกต 5 ✓ (ไม่บังคับ) · เกต 4 ✗ R:R 0.598** (reward 1.672×A ต้อง ≥ 5.590×A) · ช่วง 3+4 **−8.1928** (hi20−B **6.138×A** < 7.5) · ATR ต้อง ≤ **24.61** · MA200 vs E_max +10.3% · dd20 −18.12% ✗ + ขา 1D 12-04 (−8.01%) ✓ ผ่านถึงปิด **12-17** (นิ่ง = หลุด 12-18) | WATCH | — | F ไม่ถูกทำลาย (กลาง) · ATR 30.0766 (6.62%) · 12-16 ไม่มีเอกสารใหม่ · mcap 681.93 B$ | — |
+| DEC-20261217-02 | DAILY-2026-12-17 | 2026-12-17 | ARM | MISSING | MISSING | MISSING | — (ขา 1D 12-04 วันสุดท้าย) | — | — | — | **TRIGGERED ([A]+[B])** | **close 170.79 > anchor 162.8275 ⇒ ขา price ผ่าน** · volR **1.317** · CIR **76.7%** ⇒ **ผ่าน [A] ด้วย** (ชื่อเดียวในรอบ) · **hl_streak 3** (แก้จาก 2 · step 12-16: 162.4771 > 154.16 = 0.732×A) · **anchor ใหม่ 173.3099** ⇒ 12-17 ปิด > 173.3099 (+1.47% = 0.222×A) · vol ≥ **5,795,018** · **เกต 3 ✓ 2.399×A · เกต 4 ✗ R:R 0.383 · เกต 5 ✓ (reward 0.918×A ≤ 1.5×A)** · ช่วง 3+4 **−7.4144** (hi20−B 4.236×A) · ATR ต้อง ≤ 6.41 · **MA200 237.7763 > E_max +55.2%** · ใต้ MA200 33 แท่ง · S-trigger +39.2% = 5.90×A (ทำได้ 11/242) · dd20 −10.88% ✗ + ขา 1D 12-04 (−10.15%) ✓ ผ่านถึงปิด **12-17** · **12-17 = Bear Cave special investigation (ยังไม่เผยแพร่ ณ 10:12Z · teaser ไม่ชี้ ARM)** | WATCH | — | F ผ่านแบบมีเงื่อนไข (คุณภาพกำไร) · ATR 11.3562 (6.65%) · related-party $1,499M = 30.5% รายได้ · ไม่มีเอกสารใหม่ | — |
+| DEC-20261217-03 | DAILY-2026-12-17 | 2026-12-17 | PFG | MISSING | MISSING | MISSING | — (ขา 1D 12-10 + 12-11) | — | — | — | WATCH | **close 92.41 < anchor 97.06 (+5.03% = 1.182×A) · low 91.11 < 93.13 ⇒ hl_streak 2 → 0 (รีเซ็ต)** ⇒ T-trigger สิ้นผล · volR 1.179 (ไม่ถึง climax) · hurdle 96.59 · vol ≥ **1,813,467** · **เกต 3 ✗ 0.852×A · เกต 4 ✗ R:R 1.686 · เกต 5 ✗ reward 2.53×A** · ช่วง 3+4 **−1.2498** (hi20 112.31 roll) · MA200 105.9112 > E_max +13.0% · ชั้นเตือนใหม่ **91.11** (93.13 consume) · invalidation 89.06 (ชั้น 2 84.95) · dd20 −17.72% ✗ ⇒ ขา 1D 12-10/12-11 ผ่านถึงปิด **12-23/12-24** | WATCH | — | **CEO Strable ให้ CNBC 12-16: "cyberattack" · "some customer information likely was compromised" · "no money left" · "limited"** (ผ่าน qz/MSN · ไม่ได้เปิดต้นฉบับ CNBC) ⇒ outage → data breach · 8-K ล่าสุด 12-15 22:23:45Z (5.04+8.01+9.01 · ไม่มี 1.05) · D&O blackout ยังไม่มีวันสิ้นสุด · ATR 3.9332 (4.26%) | — |
+| DEC-20261217-04 | DAILY-2026-12-17 | 2026-12-17 | SMCI | MISSING | MISSING | MISSING | — (เกต 1 หลุด 2/2) | — | — | — | **CLOSED** | **เกต 1 หลุดทั้งสองขา:** close 23.04 (+9.25% = beta SMH +5.55%) · **dd20 −13.84%** (hi20 26.74 @12-03) ✗ · **`big_1d_10s = []`** ✗ ⇒ ไม่มีสิทธิ์ถูกยกระดับ (กติกาเดียวกับ HBAN · SKHY) · เกตว่าง −1.1735 · เกต 3 1.441×A ✗ · R:R 0.781 ✗ · MA200 31.6559 > E_max +44.2% · ATR 1.5792 (6.85%) · lo20 20.7638 = invalidation ระดับเดียวกัน | REJECT | — | F "ไม่ถูกทำลาย (คุณภาพกำไรต่ำ)" กลาง ↓ · 12-16 ไม่มีเอกสารใหม่ (ล่าสุด PRE 14A 12-14) · FCF TTM −6,497.7 (ลบ 4/4) | — |
+| DEC-20261217-05 | DAILY-2026-12-17 | 2026-12-17 | NVDA | MISSING | MISSING | MISSING | — (คง INVALIDATED) | — | — | — | **INVALIDATED (3 closes)** | close **123.28** (+3.40%) < 124.50 = **close ใต้ floor แท่งที่ 3 ติด** (12-14 123.62 · 12-15 119.22 · 12-16 123.28) · **imagery ใหม่ 12-16: NY AG เปิดสอบ (WSJ print 12-16 + AP 19:43Z · ไม่มีเอกสารรัฐ = กึ่งยืนยัน)** แต่ราคายังใต้ invalidation + anchor 128.92 ยังไม่ปิดเหนือ ⇒ **ไม่เปิดเคสใหม่** · lo20 ใหม่ 118.25 (12-16) → B 119.11 · เกตว่าง 129.8363/129.5880 (−0.2483) · เกต 3 0.583×A ✗ · เกต 4 R:R 2.248 ✓ · เกต 5 3.37×A ✗ · MA200 199.3668 > E_max +53.8% | REJECT | — | 10-Q ยื่น 12-09 (material weakness · ไม่ restate) · F ไม่ถูกทำลาย (กลาง) · Form 144 12-14 · dd20 −28.12% | — |
+
+**หมายเหตุรอบ DAILY-2026-12-17 (WATCHLIST BUILDER §10 · ไม่เทรด ไม่คำนวณ size · รอบที่ 25):**
+- **โหมด WATCHLIST BUILDER — 0 ออเดอร์ · ไม่คำนวณ size · ไม่ตั้ง armed level · ไม่เรียก `alpaca_order.py`** · equity **$993.69** · positions 0 · cash 100% ≥ reserve $198.74 · risk_used 0.00% · open orders 0
+- **แท่งปิดล่าสุด 2026-12-16 (พุธ · SIP ที่ผมดึงเอง 10:57Z · `scripts/leader_r25_calc.py`):** AMD **454.45** (+9.30%, volR 0.8701) ATR 30.0766 (6.62%) dd20 −18.12% MA200 449.2547 ‖ ARM **170.79** (+9.17%, volR 1.3169) ATR 11.3562 dd20 −10.88% MA200 237.7763 ‖ PFG **92.41** (−0.87%, volR 1.179) ATR 3.9332 dd20 −17.72% MA200 105.9112 ‖ SMCI **23.04** (+9.25%) ATR 1.5792 dd20 −13.84% ‖ NVDA **123.28** (+3.40%) · **SMH 432.29 (+5.55%)** · ตรงกับ tech ทุกช่อง
+- **มติ 1 — SMCI → CLOSED:** dd20 −21.13% → **−13.84%** ในแท่งเดียว (ราคาเด้ง +9.25%) + `big1d = []` ⇒ เกต 1 หลุด 2/2 · watchlist **5 → 4**
+- **มติ 2 — reading fork (tech ถาม) ตัดสินแล้ว:** เช็ค close กับ anchor ที่ governs ก่อนวันนี้ แล้วจึง roll ⇒ **AMD = TRIGGERED ([B] ขา price · volR 0.870 ⇒ [A] ตก)** · **ARM = TRIGGERED ([A]+[B])** · anchor ใหม่ 460.44 / 173.3099
+- **มติ 3 — PFG TRIGGERED → WATCH:** low 91.11 < 93.13 ⇒ hl_streak 2 → 0 · ชั้นเตือนใหม่ 91.11 · CEO CNBC 12-16 ⇒ outage → data breach (เคสยาวขึ้น ไม่ใช่ปิดเคส)
+- **มติ 4 — AMD ปิดเหนือ MA200 แท่งแรก (S 1/2) แต่ไม่ปลดเกต 4:** R:R 0.598 · ช่วง 3+4 −8.1928 · ATR ต้อง ≤ 24.61 · **S-trigger ครบ 12-17 ไม่ได้ปลดอะไร**
+- **มติ 5 — NVDA คง INVALIDATED** (3 closes ใต้ 124.50) · imagery ใหม่ NY AG 12-16 ไม่พอเปิดเคสใหม่
+- **0 ELIGIBLE · 25 รอบติด · ชื่อใหม่ 0/6–8** (ANNX เกต 2 · BKV เกต 3 · AG/CLDT/STLA เกต 2 · LAES/JMIA/AMC/AXSM/ANGX/AQST/TRON/CNL/XTND/YSS/PRAX ยังไม่ระบุเกต+ADV)
+- **ปฏิทิน:** ขาเกต 1 ของ **AMD · ARM วันสุดท้าย 12-17** (นิ่ง = หลุด 12-18 → รอบ 12-21 CLOSED) · **PFG ถึง 12-23/12-24** · **ศุกร์ 12-18 = รีวิว 4 สัปดาห์**
+- **ไม่แตะ** `ingest/trade_planning.md` · `ingest/manual_stops.json` · **0 ออเดอร์**
+- memo `reports/leader/2026-12-17-DAILY.md` · calc `data/2026-12-17-leader-r25.json` + `data/2026-12-17-leader-watchcalc.json` · `ingest/watchlist_contrarian.md` (rewrite · 4 ชื่อ) · `shared/portfolio.md`
+
+**Leader comments (รอบ 25):**
+- **AMD:** trigger ทางราคาเกิดจริง แต่ **volR 0.870 บน gap up +6.96% = ไม่มีปริมาณยืนยัน** ⇒ เป็น "ราคาผ่าน" ไม่ใช่ "ความเชื่อมั่นผ่าน" · และเมื่อผ่านแล้วก็ยังติดเกต 4 (R:R 0.598) ⇒ ตัวบล็อกไม่เคยอยู่ที่ trigger
+- **ARM:** ชื่อเดียวที่ trigger ผ่านพร้อมปริมาณ — แต่ราคา 170.79 กับ stop 143.55 ทำให้ reward ต่อ risk = 0.383 ⇒ ยิ่งเด้ง ยิ่งแย่ลงเชิง R:R
+- **PFG:** trigger ที่ได้เมื่อ 12-15 ถูกยกเลิกในแท่งเดียว (lower low 91.11) — บทเรียนเดียวกับ 12-04: **ขา higher-low ไม่ใช่ใบผ่านถาวร** · ข่าวเปลี่ยนประเภทเป็น data breach = เคสยาวขึ้น
+- **SMCI:** หลุดเพราะราคาเด้ง ไม่ใช่เพราะเวลา — และเป็นชื่อที่ปฏิทินเคยบอกว่า "รอดถึงวันรีวิว" ⇒ อย่าเชื่อว่าปฏิทินให้ความคุ้มครอง
+- **ภาพรวม:** 25 รอบ · 0 ELIGIBLE · 0 ไม้ · equity ไม่ขยับตั้งแต่ 2026-11-02 · **พรุ่งนี้ ศุกร์ 12-18 = รีวิว 4 สัปดาห์ — ข้อเสนอ (จ) เลิกใช้**
