@@ -3,10 +3,10 @@ title: "stock_decision.md"
 type: source
 status: active
 agent: leader
-created: 2026-12-17
-updated: 2026-12-17
-source_mtime: 2026-12-17 10:59 UTC
-source_sha256: f87d9ac7459735f7
+created: 2026-12-18
+updated: 2026-12-18
+source_mtime: 2026-12-18 11:00 UTC
+source_sha256: 63df167ec995dc32
 tags:
   - source/feed
   - domain/trading
@@ -15,7 +15,7 @@ related:
 source: "workspace/ingest/stock_decision.md"
 ---
 
-> 🔁 สำเนาอัตโนมัติจาก `workspace/ingest/stock_decision.md` (mtime 2026-12-17 10:59 UTC) — **ห้ามแก้ด้วยมือ** ระบบเขียนทับจากต้นฉบับ
+> 🔁 สำเนาอัตโนมัติจาก `workspace/ingest/stock_decision.md` (mtime 2026-12-18 11:00 UTC) — **ห้ามแก้ด้วยมือ** ระบบเขียนทับจากต้นฉบับ
 > ตาราง DEC-* — ผลตัดสินต่อชื่อ
 
 # Stock Decision Log
@@ -1022,3 +1022,34 @@ source: "workspace/ingest/stock_decision.md"
 - **PFG:** trigger ที่ได้เมื่อ 12-15 ถูกยกเลิกในแท่งเดียว (lower low 91.11) — บทเรียนเดียวกับ 12-04: **ขา higher-low ไม่ใช่ใบผ่านถาวร** · ข่าวเปลี่ยนประเภทเป็น data breach = เคสยาวขึ้น
 - **SMCI:** หลุดเพราะราคาเด้ง ไม่ใช่เพราะเวลา — และเป็นชื่อที่ปฏิทินเคยบอกว่า "รอดถึงวันรีวิว" ⇒ อย่าเชื่อว่าปฏิทินให้ความคุ้มครอง
 - **ภาพรวม:** 25 รอบ · 0 ELIGIBLE · 0 ไม้ · equity ไม่ขยับตั้งแต่ 2026-11-02 · **พรุ่งนี้ ศุกร์ 12-18 = รีวิว 4 สัปดาห์ — ข้อเสนอ (จ) เลิกใช้**
+
+## รอบ DAILY-2026-12-18 (WATCHLIST BUILDER · รอบที่ 26 · แท่งปิด 2026-12-17 · **รีวิว 4 สัปดาห์** · 0 ELIGIBLE · 2 TRIGGERED (AMD · ARM) · 2 WATCH (PFG · SYM 🆕) · EROC REJECT · watchlist 4→5)
+
+| decision_id | round | date | stock | news_id | finance_id | tech_id | N | F | T | avg | ผลคัด | ตกเพราะ | verdict | plan_id | finance easy exp | revision_of |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| DEC-20261218-01 | DAILY-2026-12-18 | 2026-12-18 | AMD | MISSING | MISSING | MISSING | — (ขา 1D 12-04 วันสุดท้าย) | — | — | — | **TRIGGERED (T [B] + S)** | close **507.18** (+11.60%) · hl_streak **2** (12-16 +0.814×A · 12-17 +1.319×A) · volR **0.9107 <1.0 ⇒ [A] ตก** · anchor ใหม่ **509.38** (+0.43% = 0.069×A) · anchor เดิม 460.44 swept/consumed · **S-trigger TRIGGERED:** ปิดเหนือ MA200 **450.7802** 2 แท่งติด + slope20 +5.5243% · 12-18 ต้องปิด > **452.0432** · **เกต 3 ✓ 4.277×A · เกต 5 ✓ (n/a เหนือ MA200) · เกต 4 ✗ R:R 0.175** (reward 0.748×A ต้อง ≥ 8.554×A) · ช่วง 3+4 **−11.0471** (hi20−B 5.773×A) · ATR ต้อง ≤ **24.61** (−23.0%) · E_max 407.32 < MA200 450.78 ⇒ **S-trigger ครบไม่ปลดเกต 5** · dd20 −8.62% ✗ ⇒ ขา 1D 12-04 (−8.01%) **วันสุดท้ายวันนี้** | WATCH | — | F ไม่ถูกทำลาย (กลาง) · ATR 31.9794 (6.31%) · 12-17 Form 4 ×2 (10b5-1) ไม่ใช่ imagery · mcap 831.82 B$ | — |
+| DEC-20261218-02 | DAILY-2026-12-18 | 2026-12-18 | ARM | MISSING | MISSING | MISSING | — (ขา 1D 12-04 วันสุดท้าย) | — | — | — | **TRIGGERED (T [B])** | close **192.60** (+12.77%) · hl_streak **4** · anchor ใหม่ **192.77 = hi20 ใหม่** (+0.09% = 0.014×A) · volR **2.2015** (climax-flag เชิงกลไก แต่แท่งเป็น breakout-strong-close: gap +6.50% = 50.9% · close = 98.5% ของ range ⇒ tech แยกไม่ได้ ⇒ ตัดสินที่แท่ง 12-18) · **เกต 3 ✓ 4.032×A · เกต 4 ✗ R:R 0.002 · เกต 5 ✓ (reward 0.007×A)** · ช่วง 3+4 **−8.4032** (hi20−B 4.046×A) · ATR ต้อง ≤ 6.56 (−46.1%) · **MA200 238.1187 > E_max +55.2%** · ใต้ MA200 34 แท่ง · S-trigger +23.63% = 3.74×A · dd20 −0.09% ✗ ⇒ ขา 1D 12-04 (−10.15%) **วันสุดท้ายวันนี้** | WATCH | — | F ไม่ถูกทำลาย เท่าที่ตรวจได้ (กลาง) · ATR 12.1648 (6.32%) · Bear Cave 12-17 = SYM ไม่ใช่ ARM (ธงปิด) · related-party $1,499M = 30.5% รายได้ | — |
+| DEC-20261218-03 | DAILY-2026-12-18 | 2026-12-18 | PFG | MISSING | MISSING | MISSING | — (ขา 1D 12-10 + 12-11) | — | — | — | WATCH | close **94.64** (+2.41%) < anchor 97.06 (+2.56% = 0.598×A) · hurdle **96.12** (H 12-17 = แท่งกลับตัว 3/3 · CIR 61.3%) · **hl_streak 1** (low 92.30 > 91.11 = 0.294×A) · vol ≥ **1,850,352** · volR 12-17 1.0243 (บนแท่งกลับตัว ⇒ ไม่นับ) · **เกต 3 ✗ 1.379×A · เกต 4 ✗ R:R 1.542 · เกต 5 ✗ reward 2.126×A** · ช่วง 3+4 **−1.5122** · MA200 105.9169 > E_max +13.1% · ชั้นเตือน **91.11** · invalidation 89.06 (ชั้น 2 84.95) · dd20 −15.39% ✗ ⇒ ขา 1D 12-10/12-11 ถึง **12-23/12-24** | WATCH | — | F ไม่ถูกทำลาย (กลาง ปลายล่าง) · **12-17 Bloomberg Law 16:17Z = สำนักที่ 2 ยืนยันคำพูด CEO 12-16** · CNBC (ผ่าน mlq.ai): คำฟ้อง 3 คดี S.D. Iowa + รายงาน DOL (ทุติยภูมิ) · 8-K ล่าสุด 12-15 (ไม่มี 1.05) · ATR 4.0468 (4.28%) | — |
+| DEC-20261218-04 | DAILY-2026-12-18 | 2026-12-18 | SYM | MISSING | MISSING | MISSING | **N=2** (Bear Cave 12-17 + 10-K Note 16 SEC request) | **F กลาง-ล่าง** | T not | — | **WATCH 🆕 (ชื่อใหม่)** | **เกต 1 ✓: dd20 −24.05%** (hi20 43.08 @12-02) + 1D 12-10 −10.17% (ถึง 12-23) · **ADV20 $114.8M ✓** · ราคา 32.72 ✓ · **T-trigger NOT:** anchor แรก **33.13** (H 12-17 · แท่งกลับตัว 3/3 · CIR 83.8%) · close 32.72 < 33.13 (+1.25% = 0.191×A) · **hl_streak 0** (low 30.60 < 30.76 · −0.074×A) · volR 1.8971 อยู่บนแท่งกลับตัว ⇒ ไม่นับ · vol ≥ **3,309,550** · **เกต 3 ✗ 1.113×A · เกต 4 ✓ R:R 2.163 · เกต 5 ✗ reward 2.407×A** · ช่วง 3+4 **−0.6770** (hi20−B 5.927×A · ATR ต้อง ≤ 1.70 = −21.0%) · **MA200 44.5165 > E_max +35.4% · slope20 −4.32% ⇒ S-trigger ตกขา slope** · ใต้ MA200 156 แท่ง · invalidation **30.325** (52w low) · ชั้นเตือน **30.60** | WATCH | — | **10-K FY2026 (2026-09-26 · acc `0001837240-26-000049`) เปิดเอง: backlog $22.3B · Walmart ~87% รายได้/~47% backlog · Exol ~7% รายได้ + backlog $11.5B · SoftBank 65% ของ Exol · prepaid forward 9,877,500 หุ้น $274.68M (12-09) · Note 16 = SEC Division of Enforcement ขอเอกสาร (พ.ย. 2026)** · verdict **ไม่ถูกทำลาย · กลาง-ล่าง** (rev 2,804.9 M$ +24.8% · GAAP NI 132.8 M$ · FCF 595.9 M$ · net cash 2,025 M$ · หนี้ 0 · guidance Q1 FY2027 คงอยู่) · block 8.5M @$33.45 = ทุติยภูมิ ไม่พบใน EDGAR | — |
+| DEC-20261218-05 | DAILY-2026-12-18 | 2026-12-18 | EROC | MISSING | NOT DISPATCHED | NOT DISPATCHED | — | — | — | — | **REJECT** | **เกตสภาพคล่อง (news เกต 4): ADV20 $26.2M < $50M** · ไม่มี MA200 (133 แท่ง ⇒ S-trigger ทำไม่ได้) · dd20 −4.20% ⇒ เกต 1 อยู่ได้ด้วยขา 1D 12-04/12-10 เท่านั้น (หมด 12-23) · close 8.22 (+10.34%) · ATR 0.846 (10.29%) · R:R 0.060 · ไม่ได้สั่ง tech/finance (leader ตัดที่ 10:11Z) | REJECT | — | Wolfpack short report 12-10 + Johnson Fistel investigation notice 12-17 · dd20h −3.97% · ราคาเด้งกลับแรง ⇒ ตลาดไม่เชื่อรายงาน | — |
+| DEC-20261218-06 | DAILY-2026-12-18 | 2026-12-18 | NVDA | MISSING | MISSING | MISSING | — (คง INVALIDATED) | — | — | — | **INVALIDATED** | close **137.77** (+11.75%) = beta ของ melt-up · **3 closes ใต้ 124.50 (12-14/15/16) ยัง governs** ⇒ ไม่เปิดเคสใหม่ · dd20 **−19.67%** ยังไม่ถึง −20% (ขาด 0.33pp) · big1d = [] · anchor ใหม่ 138.46 · invalidation 124.50 · lo20 118.25 (12-16) · ATR 7.7644 · เกต 3 ✓ 2.514×A · เกต 4 ✗ 0.864 · เกต 5 ✗ 2.172×A · MA200 199.1404 > E_max +54.5% | REJECT | — | 10-Q ยื่น 12-09 (material weakness · ไม่ restate) · imagery NY AG 12-16 (กึ่งยืนยัน ไม่มีเอกสารรัฐ) · F ไม่ถูกทำลาย (กลาง) | — |
+
+**หมายเหตุรอบ DAILY-2026-12-18 (WATCHLIST BUILDER §10 · ไม่เทรด ไม่คำนวณ size · รอบที่ 26 · **รีวิว 4 สัปดาห์**):**
+- **โหมด WATCHLIST BUILDER — 0 ออเดอร์ · ไม่คำนวณ size · ไม่ตั้ง armed level · ไม่เรียก `alpaca_order.py`** · equity **$993.69** · positions 0 · cash 100% ≥ reserve $198.74 · risk_used 0.00% · open orders 0
+- **แท่งปิดล่าสุด 2026-12-17 (พฤหัส · SIP ที่ผมดึงเอง 10:11Z · `data/2026-12-18-leader-watchcalc.json`):** AMD **507.18** (+11.60%, volR 0.9107) ATR 31.9794 (6.31%) dd20 −8.62% MA200 450.7802 ‖ ARM **192.60** (+12.77%, volR 2.2015) ATR 12.1648 dd20 −0.09% hi20 ใหม่ 192.77 MA200 238.1187 ‖ PFG **94.64** (+2.41%, volR 1.0243) ATR 4.0468 dd20 −15.39% MA200 105.9169 ‖ **SYM 32.72** (+4.17%, volR 1.8971) ATR 2.152 dd20 −24.05% MA200 44.5165 ‖ NVDA 137.77 (+11.75%) · **SMH 468.28 (+8.33%)** · SPY +3.30% · QQQ +4.45% · KIE +1.24% · XLF +2.03% · KRE +1.31% · ตรงกับ tech ทุกช่อง (ต่าง 2 ช่อง: SYM ใต้ MA200 156 แท่ง · ARM hl_streak 4 — ใช้ของ tech)
+- **มติ 1 — SYM เข้า watchlist เป็น WATCH:** เกต 1 ✓ (dd20 −24.05% + 1D 12-10) · ADV $114.8M ✓ · **T-trigger NOT** (anchor 33.13 · hl 0 · volR บนแท่งกลับตัว) · เกต 3 ✗ 1.113×A · **เกต 4 ✓ 2.163** · เกต 5 ✗ 2.407×A · MA200 > E_max +35.4% · **N=2 เพราะ 10-K Note 16 เขียนเองว่า SEC Division of Enforcement ขอเอกสาร (พ.ย. 2026)** — finance verdict ไม่ถูกทำลาย กลาง-ล่าง · **ยังไม่ priced** (12-17 SYM +4.17% vs SMH +8.33%)
+- **มติ 2 — EROC REJECT:** ADV20 **$26.2M < $50M** · ไม่มี MA200 · dd20 −4.20% ⇒ ไม่สั่ง tech/finance
+- **มติ 3 — AMD ครบ S-trigger 2 แท่ง แต่ไม่ปลด:** `E_max 407.32 < MA200 450.78` ∧ R:R **0.175** (reward 0.748×A) ⇒ **S-trigger ไม่ใช่ทางออก**
+- **มติ 4 — ARM hl_streak 4 / anchor 192.77 / hi20 ใหม่** ⇒ dd20 ยุบ −0.09% · ขาเกต 1 เหลือ 1D 12-04 วันสุดท้ายวันนี้
+- **มติ 5 — PFG คง WATCH** (hl 1 · anchor 97.06 · hurdle 96.12 · เกต 3 1.379×A ตก) · Bloomberg Law 12-17 = สำนักที่ 2 ยืนยันคำพูด CEO + คำฟ้อง 3 คดี/DOL (ทุติยภูมิ)
+- **มติ 6 — NVDA คง INVALIDATED** (3 closes ใต้ 124.50 · ราคา 137.77 = beta · dd20 −19.67%)
+- **มติ 7 — roll (`data/2026-12-18-leader-roll-r26.json`):** นิ่ง ⇒ **AMD · ARM gate 1 = false ที่ปิด 12-18** ⇒ **watchlist 5 → 2 (PFG · SYM) รอบ 12-21** · PFG ผ่านถึง 12-24 · **SYM ผ่านถึง 12-31** (หลุด 01-04)
+- **★ รีวิว 4 สัปดาห์ (2026-11-20 → 2026-12-18):** 21 รอบ DAILY (r6 → r26) · **0 ELIGIBLE · 0 ไม้ · 0 ออเดอร์** · equity $993.69 ไม่เปลี่ยนตั้งแต่ 2026-11-02 · เกตเทรด 0/5 ทุกชื่อ · ชื่อใหม่ผ่านครบ 0/6–8 หกรอบติด · **ข้อเสนอ (จ) เลิกใช้โหมด** เพราะเกต 3+4+5 ปฏิเสธตัวเองเชิงคณิต (`3A ≤ T1−E ≤ 1.5A` เป็นไปไม่ได้) และเส้นทางที่เหลือต้อง `hi20−B ≥ 7.5×A` ∧ `MA200 ≤ E_max` ซึ่งไม่มีชื่อใดทำได้
+- **ไม่แตะ** `ingest/trade_planning.md` · `ingest/manual_stops.json` · `shared/strategy-contrarian.md` · **0 ออเดอร์**
+- memo `reports/leader/2026-12-18-DAILY.md` · calc `data/2026-12-18-leader-gate-r26.json` (`scripts/leader_r26_gate.py`) + `data/2026-12-18-leader-roll-r26.json` (`scripts/leader_r26_roll.py`) + `data/2026-12-18-leader-watchcalc.json` · `ingest/watchlist_contrarian.md` (rewrite · 5 ชื่อ + รีวิว 4 สัปดาห์) · `shared/portfolio.md`
+
+**Leader comments (รอบ 26 · รีวิว 4 สัปดาห์):**
+- **AMD:** ราคา +11.60% ทำให้ทั้งสองขาของ trigger ผ่าน (hl 2 + ปิดเหนือ MA200 2 แท่ง) — และทำให้ **R:R เหลือ 0.175** ⇒ **สัญญาณดีขึ้น แต่ดีลแย่ลง** นี่คือกลไกที่ทำให้โหมดนี้ไม่มีวันยกระดับ: trigger ทุกตัวมาถึงพร้อมกับราคาที่วิ่งไปหาเป้าหมาย
+- **ARM:** hl 4 แท่งติด = โครงสร้างดีที่สุดใน watchlist แต่ reward 0.007×A เพราะ hi20 เป็นของเมื่อวานเอง ⇒ **ไม่มีที่ว่างระหว่างราคากับเป้าหมาย**
+- **SYM:** เคส imagery ที่ได้เอกสารปฐมภูมิจริง (10-K Note 16 = SEC enforcement request) และ R:R 2.163 ผ่านเกต 4 เป็นชื่อแรกในหลายรอบ — แต่ **risk แคบ 1.113×A** ⇒ เกต 3 ตก และ reward 2.407×A ตกเกต 5 ⇒ **ผ่านมารอบเดียวแล้วก็จะตายที่เกต 3+5**
+- **ภาพรวม 4 สัปดาห์:** 21 รอบ · 0 ELIGIBLE · 0 ไม้ · equity คงที่ · **ข้อเสนอ (จ) เลิกใช้** — ผู้ใช้ตัดสิน (ก)–(จ)
