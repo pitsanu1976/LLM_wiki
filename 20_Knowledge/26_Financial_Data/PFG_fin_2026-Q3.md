@@ -75,4 +75,16 @@ Links: [[PFG]] · [[trading-finance-moc]]
 - **ทุติยภูมิที่ไม่ยืนยัน:** claimdepot ระบุมีผู้ขายข้อมูล Principal ~2.2GB ลงประกาศ **28-09-2026** (ก่อนเหตุ) — ไม่มีเอกสารปฐมภูมิ
 - **F score (รอบ 2026-12-21): 7/10** · verdict "ไม่ถูกทำลาย · กลาง-ล่าง" (คงเดิม) · mcap **20,339.3 M$** (× 95.77) · **P/E 10.29x** · **P/B 1.72x** · เพดาน 5% = 1,017.0 M$ · scenario 50/150/350/700 M$ = 0.25/0.74/1.72/3.44%
 
+## อัปเดต 2026-12-21 10:17Z (DAILY-2026-12-21 · 6 ข้อตรวจพื้นฐาน · EDGAR scan เอง 10:17Z)
+
+- **EDGAR 2026-12-18 21:00Z → 2026-12-21 10:17Z: 0 รายการ** (ล่าสุด 8-K `0001104659-26-137427` 15-12T22:23:45Z) · รายงานรอบ: `workspace/reports/finance/2026-12-21-PFG.md` · ราคา close 18-12 = **95.77** ⇒ mcap **20,339.3 M$** (212,376,467 × 95.77) · P/E **10.29x** · P/B **1.72x** · เพดาน 5% = **1,017.0 M$**
+- **capex เจอแล้ว (ปิดช่องว่างเดิม "capex ไม่เปิด ⇒ FCF คำนวณไม่ได้"):** 10-Q Q3-2026 CF มีบรรทัด **"Net purchases of property and equipment"** — 9M-2026 **148.5** · 9M-2025 63.6 · 6M-2026 101.4 · 3M-2026 33.8 · FY2025 **98.0** (10-K audited) · FY2024 68.8
+- **FCF 4 ไตรมาส (calc, M$):** Q4-25 **1,709.3** (OCF 1,743.7 − capex 34.4) · Q1-26 **153.3** (187.1 − 33.8) · Q2-26 **2,009.8** (2,077.4 − 67.6) · Q3-26 **1,479.6** (1,526.7 − 47.1) ⇒ **TTM 5,352.0 = 32.19% ของ TTM revenue 16,628.0** · capex เพียง **3.3% ของ OCF** ⇒ FCF ≈ OCF, ใช้เป็นตัววัดคุณภาพไม่ได้ (view) · Q4-25 capex มาจาก FY2025 − 9M2025 (calc)
+- **Rating (10-Q Q3-2026, RATINGS section):** PFG senior unsecured **A- (S&P) · Baa1 (Moody's) · A- (Fitch) · a (A.M. Best)** · Principal Life IFS **A+ · A1 · AA- · A+** · CP **A-1+ / P-1 / AMB 1+** · **outlook Stable ทั้ง 4 สำนัก** (review เม.ย.–มิ.ย. 2026 = **ก่อนเหตุ 02-12**) · *"no significant changes or actions in ratings and rating outlooks"* ตั้งแต่ 1-1-2026 ถึงวันยื่น
+- **Covenant:** **0 hit "covenant" ที่เกี่ยวกับหนี้** (hit ที่พบเป็น covenant ในสัญญาลงทุน/private placement) ⇒ **"ไม่พบ" ในเอกสารที่เปิด** (สัญญาเงินกู้เต็มไม่ได้เปิด) · MD&A: *"no unique material cash requirements from known contractual and other obligations"*
+- **หนี้ครบ 12 เดือน ณ 30-09-2026:** notes **3.1% $350.0M due พ.ย. 2026** (*"next maturity occurring in November 2026"*) + ST debt 177.6 = **527.6 M$** · facility $900M **ยืดถึง ก.ย. 2031** (เดิม ต.ค. 2027) · contingent funding agreements $500M (มี.ค. 2025) + $350M (มี.ค. 2018) ใช้ได้ 30 ปี
+- **Blackout สิ้นสุด 15-12 — แก้ความเข้าใจเดิม:** 8-K `...137427` Item 5.04: *"The Blackout Period began December 3, 2026 and ended as of December 15, 2026"* · Item 8.01: *"all customers are able to log into their accounts and view account balances, and Retirement customers can transact"* แต่ *"continues to work to restore full functionality"* · **0 hit "1.05"** · เอกสารมี Item 5.04 + 8.01 + 9.01 (field `items` ของ EDGAR แสดงแค่ 5.04,9.01)
+- **สำรอง/impairment:** 10-Q Q3-2026 (งวดถึง 30-09, ก่อนเหตุ) **0 hit "cyber"/"unauthorized"** · Note 15: *"generally not able to estimate the possible loss or range of loss"* · *"could… establish accruals in amounts that we could not estimate as of September 30, 2026"* ⇒ **ไม่มี accrual จากเหตุในงบ**
+- **verdict คงเดิม:** ไม่ถูกทำลาย · กลาง-ล่าง · F 7/10
+
 [[PFG]] · [[trading-finance-moc]]

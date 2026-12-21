@@ -93,3 +93,16 @@ Q1 189.5 (30.08%) · Q2 218.0 (32.22%) · Q3 **−164.6** (−22.84%) · Q4 **35
 - **Form 4 14-12 (`0001628280-26-079062`, event 11-12):** **กรรมการ Stephen G. Pagliuca ซื้อ 100,000 Class A — 68,252 @ wavg $31.7579 + 31,748 @ $32.4087 ≈ $3.196M (wavg $31.9645)** ผ่าน LLC · ตรงข้าม: Kane ขาย 25,000 @ $39.6961 (04-12) · Krasnow ขาย 2,000 @ ~$37–39 (07-12) · Form 3 Sonar/SoftBank 11-12: 9,877,500 Class A
 - **F score (รอบ 2026-12-21): 6/10** · verdict คงเดิม "ไม่ถูกทำลาย · กลาง-ล่าง"
 - **ราคา 21-12:** mcap **20,630.3 M$** (605,703,440 × 34.06) · P/E GAAP **162.2x** / adj **64.3x** · P/B **16.72x** · EV/adj EBITDA **52.6x** · FCF yield 2.89% · เพดาน 5% mcap = 1,031.5 M$
+
+## อัปเดต 2026-12-21 10:17Z (DAILY-2026-12-21 · 6 ข้อตรวจพื้นฐาน · EDGAR scan เอง 10:17Z)
+
+- **EDGAR 2026-12-18 21:00Z → 2026-12-21 10:17Z: 0 รายการ** (ล่าสุด Form 144 `0001950047-26-012370` 16-12T21:32:48Z) · รายงานรอบ: `workspace/reports/finance/2026-12-21-SYM.md`
+- **FCF 595.9 = นิยาม FCF ของบริษัทเองเป๊ะ** — 10-K: OCF **680,166** − *"Purchases of property and equipment and capitalization of internal use software development costs"* **(84,244)** = **595,922** (FY2025 866,939 − 79,030 = 787,909 · FY2024 (58,077) − 44,374 = **−102,451**) ⇒ ไม่มี capitalized software ตกหล่น
+- **FCF คุณภาพ (calc):** OCF − การเพิ่มขึ้นของ deferred revenue = **181.4 (FY2026)** vs **260.5 (FY2025)** = **−30.4%** · Q4 = 353.1 = **59.3%** ของ TTM FCF
+- **เกณฑ์ข้อ 1 (view, ประกาศก่อนตัดสิน):** (a) TTM FCF > 0 ✓ (b) margin ≥ 5% ✓ (21.24%) (c) ≥3/4 ไตรมาสบวก ✓ (d) ไม่มีไตรมาสเดียว > 50% TTM ✗ ⇒ **ผ่านแบบมีเงื่อนไข**
+- **Note 16 — accrual:** **ไม่มีจำนวน/ช่วงตัวเลข**; มีแต่ *"As of September 26, 2026, the Company had made appropriate provisions related to such matters"* · SEC request มา **พ.ย. 2026 = หลังวันงบ** · 0 hit `subpoena` / `Civil Investigative` / `reserve for litigation` / `accrued litigation` / `loss contingency`
+- **ประเมินเป็นเงินได้ = บางส่วน:** ≤ **3.25% ของ mcap (671.5 M$)** = unbilled AR 487.7 (**2.36%**) + equity Exol 149.5 (**0.72%**) + recall liability 34.3 (**0.17%**) — เป็นเพดานจากรายการในงบ ไม่ใช่ผลจากการสอบ · **deferred revenue 1,866.6 = 9.05% ไม่นับเป็นความเสียหาย** (ภาระให้บริการ/เงินรับแล้ว) · ค่าปรับ SEC/คดี **ประเมินไม่ได้**
+- **Guidance ยืนยันจากต้นทาง:** *"OUTLOOK For the first quarter of fiscal 2027, Symbotic expects revenue of $805 million to $825 million and adjusted EBITDA of $110 million to $120 million"* (8-K `0001837240-26-000047` EX-99.1) · 8-K หลังนั้นฉบับเดียว `0001837240-26-000053` (12-08) = CTO, **0 hit guidance/outlook/withdraw**
+- **verdict คงเดิม:** ไม่ถูกทำลาย · กลาง-ล่าง · F 6/10
+
+[[SYM]] · [[trading-finance-moc]]
