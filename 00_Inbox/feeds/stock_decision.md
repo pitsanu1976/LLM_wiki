@@ -5,8 +5,8 @@ status: active
 agent: leader
 created: 2026-12-21
 updated: 2026-12-21
-source_mtime: 2026-12-21 03:04 UTC
-source_sha256: 0372f5632200172c
+source_mtime: 2026-12-21 03:40 UTC
+source_sha256: f064bc12890f89ba
 tags:
   - source/feed
   - domain/trading
@@ -15,7 +15,7 @@ related:
 source: "workspace/ingest/stock_decision.md"
 ---
 
-> 🔁 สำเนาอัตโนมัติจาก `workspace/ingest/stock_decision.md` (mtime 2026-12-21 03:04 UTC) — **ห้ามแก้ด้วยมือ** ระบบเขียนทับจากต้นฉบับ
+> 🔁 สำเนาอัตโนมัติจาก `workspace/ingest/stock_decision.md` (mtime 2026-12-21 03:40 UTC) — **ห้ามแก้ด้วยมือ** ระบบเขียนทับจากต้นฉบับ
 > ตาราง DEC-* — ผลตัดสินต่อชื่อ
 
 # Stock Decision Log
@@ -1057,3 +1057,5 @@ source: "workspace/ingest/stock_decision.md"
 - **ARM:** hl 4 แท่งติด = โครงสร้างดีที่สุดใน watchlist แต่ reward 0.007×A เพราะ hi20 เป็นของเมื่อวานเอง ⇒ **ไม่มีที่ว่างระหว่างราคากับเป้าหมาย**
 - **SYM:** เคส imagery ที่ได้เอกสารปฐมภูมิจริง (10-K Note 16 = SEC enforcement request) และ R:R 2.163 ผ่านเกต 4 เป็นชื่อแรกในหลายรอบ — แต่ **risk แคบ 1.113×A** ⇒ เกต 3 ตก และ reward 2.407×A ตกเกต 5 ⇒ **ผ่านมารอบเดียวแล้วก็จะตายที่เกต 3+5**
 - **ภาพรวม 4 สัปดาห์:** 21 รอบ · 0 ELIGIBLE · 0 ไม้ · equity คงที่ · **ข้อเสนอ (จ) เลิกใช้** — ผู้ใช้ตัดสิน (ก)–(จ)
+| DEC-20261221-01 | RESCAN-T5-2026-12-21 | 2026-12-21 | SYM | RESCAN-T5 | RESCAN-T5 | RESCAN-T5 | — (โหมด watchlist ไม่ให้ N; ต้อง 9.90) | **6.0** | **6.6** | — | **TRIGGERED [A]** | ปิด 34.06 > anchor 33.13 (+0.423×A) · volR 1.1574 · CIR 65.7% · anchor ใหม่ 34.76 · hl 1 · เกต 3 ✓ 1.700×A · เกต 4 ✗ R:R@close 1.207 · เกต 5 ✗ reward 2.053×A · hi20−B 5.806×A · MA200 > E_max +35.12% · ขาเกต 1 หมดอายุ 12-23 | WATCH | — | F 6/10: SEC Enforcement กำลังสอบ (ประเมินเป็นเงินไม่ได้) · ลูกค้าเดียว 87% รายได้ · FCF มาจาก deferred revenue · 10-K FY2026 Note 22: Walmart commitment ~$6.0B | — |
+| DEC-20261221-02 | RESCAN-T5-2026-12-21 | 2026-12-21 | PFG | RESCAN-T5 | RESCAN-T5 | RESCAN-T5 | — (ต้อง 8.65) | **7.0** | **6.85** | — | **TRIGGERED [B]** | close 95.77 < anchor 97.06 · hl_streak 2 (+0.292×A/+0.591×A) · hurdle 96.35 · เกต 3 ✓ 1.647×A · เกต 4 ✗ R:R@close 1.194 · เกต 5 ✗ reward 1.966×A · hi20−B 5.578×A · MA200 > E_max +13.16% · ขาเกต 1 หมดอายุ 12-24 | WATCH | — | F 7/10: cyberattack — ขอบเขตข้อมูลยังไม่เปิด · คำฟ้อง 6 คดี (เพิ่ม 3 ใน 9 วัน) · ไม่มี 8-K ใหม่หลัง 12-15 · ไม่มี Item 1.05 | — |
