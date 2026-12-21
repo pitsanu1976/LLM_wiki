@@ -5,8 +5,8 @@ status: active
 agent: leader
 created: 2026-12-21
 updated: 2026-12-21
-source_mtime: 2026-12-21 03:40 UTC
-source_sha256: f064bc12890f89ba
+source_mtime: 2026-12-21 10:58 UTC
+source_sha256: 0d8708ab8a74ff11
 tags:
   - source/feed
   - domain/trading
@@ -15,7 +15,7 @@ related:
 source: "workspace/ingest/stock_decision.md"
 ---
 
-> 🔁 สำเนาอัตโนมัติจาก `workspace/ingest/stock_decision.md` (mtime 2026-12-21 03:40 UTC) — **ห้ามแก้ด้วยมือ** ระบบเขียนทับจากต้นฉบับ
+> 🔁 สำเนาอัตโนมัติจาก `workspace/ingest/stock_decision.md` (mtime 2026-12-21 10:58 UTC) — **ห้ามแก้ด้วยมือ** ระบบเขียนทับจากต้นฉบับ
 > ตาราง DEC-* — ผลตัดสินต่อชื่อ
 
 # Stock Decision Log
@@ -1059,3 +1059,31 @@ source: "workspace/ingest/stock_decision.md"
 - **ภาพรวม 4 สัปดาห์:** 21 รอบ · 0 ELIGIBLE · 0 ไม้ · equity คงที่ · **ข้อเสนอ (จ) เลิกใช้** — ผู้ใช้ตัดสิน (ก)–(จ)
 | DEC-20261221-01 | RESCAN-T5-2026-12-21 | 2026-12-21 | SYM | RESCAN-T5 | RESCAN-T5 | RESCAN-T5 | — (โหมด watchlist ไม่ให้ N; ต้อง 9.90) | **6.0** | **6.6** | — | **TRIGGERED [A]** | ปิด 34.06 > anchor 33.13 (+0.423×A) · volR 1.1574 · CIR 65.7% · anchor ใหม่ 34.76 · hl 1 · เกต 3 ✓ 1.700×A · เกต 4 ✗ R:R@close 1.207 · เกต 5 ✗ reward 2.053×A · hi20−B 5.806×A · MA200 > E_max +35.12% · ขาเกต 1 หมดอายุ 12-23 | WATCH | — | F 6/10: SEC Enforcement กำลังสอบ (ประเมินเป็นเงินไม่ได้) · ลูกค้าเดียว 87% รายได้ · FCF มาจาก deferred revenue · 10-K FY2026 Note 22: Walmart commitment ~$6.0B | — |
 | DEC-20261221-02 | RESCAN-T5-2026-12-21 | 2026-12-21 | PFG | RESCAN-T5 | RESCAN-T5 | RESCAN-T5 | — (ต้อง 8.65) | **7.0** | **6.85** | — | **TRIGGERED [B]** | close 95.77 < anchor 97.06 · hl_streak 2 (+0.292×A/+0.591×A) · hurdle 96.35 · เกต 3 ✓ 1.647×A · เกต 4 ✗ R:R@close 1.194 · เกต 5 ✗ reward 1.966×A · hi20−B 5.578×A · MA200 > E_max +13.16% · ขาเกต 1 หมดอายุ 12-24 | WATCH | — | F 7/10: cyberattack — ขอบเขตข้อมูลยังไม่เปิด · คำฟ้อง 6 คดี (เพิ่ม 3 ใน 9 วัน) · ไม่มี 8-K ใหม่หลัง 12-15 · ไม่มี Item 1.05 | — |
+
+
+## รอบ DAILY-2026-12-21 (WATCHLIST BUILDER · รอบที่ 27 · แท่งปิด 2026-12-18 · 0 ELIGIBLE · 2 TRIGGERED (SYM · PFG) · AMD · ARM → CLOSED · watchlist 5→2)
+
+| decision_id | round | date | stock | news_id | finance_id | tech_id | N | F | T | avg | ผลคัด | ตกเพราะ | verdict | plan_id | finance easy exp | revision_of |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| DEC-20261221-03 | DAILY-2026-12-21 | 2026-12-21 | SYM | MISSING | MISSING | MISSING | — (โหมด watchlist ไม่ให้ N) | 6.0 | 6.6 | — | **TRIGGERED [A]** | ปิด **34.06** > anchor governing 33.13 (+0.423×A) · volR **1.1574** · CIR 65.7% ⇒ [A] ครบ ⇒ **anchor ใหม่ 34.76** (H 12-18 · แท่งกลับตัว 3/3) · hl **1** (ถัดไป > 32.9397) · vol ต้อง ≥ **3,381,717** · S-threshold **44.3997** (slope20 −4.315% ตกขา · 1/242) · **เกต 3 ✓ 1.700×A · เกต 4 ✗ R:R 1.207 · เกต 5 ✗ reward 2.053×A** · ช่วง 3+4 **−0.7445** · hi20−B 5.806×A (<7.5) · ATR ต้อง ≤1.701 (−22.6%) · MA200 44.4208 > E_max +35.12% · dd20 **−20.938% ✓** (kill 34.464) · 1D 12-10 −10.17% ถึงปิด **12-23** · dd20 อยู่ถึง 12-31 แล้วหลุด 01-04 | WATCH | — | F 6/10: 10-K FY2026 Note 16 = SEC Division of Enforcement voluntary request (พ.ย. 2026) · FCF 595.9 M$ (21.24%) · net cash 2,025.1 · หนี้ 0 · guidance Q1 FY2027 คงอยู่ · **ไม่มี accrual ระบุจำนวน** · ความเสียหายประเมินได้บางส่วน ≤3.25% mcap | — |
+| DEC-20261221-04 | DAILY-2026-12-21 | 2026-12-21 | PFG | MISSING | MISSING | MISSING | — (โหมด watchlist ไม่ให้ N) | 7.0 | 6.85 | — | **TRIGGERED [B]** | hl_streak **2** (low 94.71 > 92.30 = +0.591×A · step 0.292×A) · [A] ยังไม่ผ่าน: close **95.77** < anchor **97.06** · hurdle **96.35** · vol ต้อง ≥ **1,927,869** · hl ถัดไป > 95.1175 · S-threshold **105.9969** (slope +0.904% ผ่าน · 2/242 · แท่ง 2 ≥ ~106.07) · **เกต 3 ✓ 1.647×A · เกต 4 ✗ R:R 1.194 · เกต 5 ✗ reward 1.966×A** · ช่วง 3+4 **−1.5660** · hi20−B 5.578×A · ATR ต้อง ≤3.031 (−25.6%) · MA200 105.9282 > E_max +13.16% · dd20 −14.33% ✗ · 1D 12-10 −8.71% ถึง **12-23** · 12-11 −8.63% ถึง **12-24** | WATCH | — | F 7/10: cyberattack 12-02 → 8-K 12-11/12-15 · **blackout สิ้นสุด 15-12** · capex เจอ ⇒ FCF TTM 5,352.0 (32.19%) · rating A-/Baa1/A-/a Stable · **ไม่มี Item 1.05** · คำฟ้อง 3 คดี (ทุติยภูมิ) · EDGAR window = 0 filing | — |
+| DEC-20261221-05 | DAILY-2026-12-21 | 2026-12-21 | AMD | MISSING | MISSING | MISSING | — (เกต 1 หลุด 2/2) | — | — | — | **CLOSED** | **เกต 1 = 0 ขา:** dd20 **−0.543%** ✗ · `big1d_10s = []` (1D 12-04 −8.01% เป็นแท่งที่ 11 ⇒ หลุดหน้าต่าง 10 แท่ง 12-07…12-18) · close 512.84 (+1.116%) · hi20 ใหม่ 515.64 (12-18) · ATR 32.8101 · E_min 419.6151 / E_max 399.4480 / ช่วง −20.1671 · MA200 452.3472 > E_max +13.24% · ปิดเหนือ MA200 3 แท่ง ⇒ เกต 5 ไม่บังคับ แต่ R:R 0.010 ✗ | REJECT | — | CLOSED ตาม roll รอบ 26 · ไม่ re-arm · ไม่มีเหตุการณ์ใหม่ | — |
+| DEC-20261221-06 | DAILY-2026-12-21 | 2026-12-21 | ARM | MISSING | MISSING | MISSING | — (เกต 1 หลุด 2/2) | — | — | — | **CLOSED** | **เกต 1 = 0 ขา:** dd20 **−0.04%** ✗ (hi20 ใหม่ 195.328 @12-18) · `big1d_10s = []` (12-04 −10.15% หลุดหน้าต่าง) · close 195.25 (+1.376%) · ATR 12.1382 · E_min 161.7573 / E_max 153.9056 / ช่วง −7.8517 · MA200 238.4919 > E_max +54.96% · R:R 0.001 ✗ | REJECT | — | CLOSED ตาม roll รอบ 26 · ไม่ re-arm · ไม่มีเหตุการณ์ใหม่ | — |
+
+**หมายเหตุรอบ DAILY-2026-12-21 (WATCHLIST BUILDER §10 · ไม่เทรด ไม่คำนวณ size · รอบที่ 27):**
+- **โหมด WATCHLIST BUILDER — 0 ออเดอร์ · ไม่คำนวณ size · ไม่ตั้ง armed level · ไม่เรียก `alpaca_order.py`** · equity **$993.69** · positions 0 · cash 100% ≥ reserve $198.74 · risk_used 0.00% · open orders 0 (GET 10:56:01Z)
+- **แท่งปิดล่าสุด 2026-12-18 (SIP, leader 09:46Z · `data/2026-12-21-leader-watchcalc.json`):** SYM 34.06 (+4.095%, volR 1.1574) ATR 2.197 dd20 −20.938% MA200 44.4208 ‖ PFG 95.77 (+1.194%, volR 1.3913) ATR 4.0747 dd20 −14.33% MA200 105.9282 ‖ AMD 512.84 dd20 −0.543% ‖ ARM 195.25 dd20 −0.04% ‖ NVDA 141.22 dd20 −17.656% · SMH 470.61 (+0.498%) · SPY +1.147% · QQQ +1.575% · XLF +1.217%
+- **มติ 1 — AMD · ARM → CLOSED:** เกต 1 หลุดทั้งสองขาทั้งคู่ (dd20 + หน้าต่าง 1D) ⇒ watchlist **5 → 2 (SYM · PFG)**
+- **มติ 2 — SYM → TRIGGERED [A]** (anchor 33.13 → 34.76) · **มติ 3 — PFG → TRIGGERED [B]** (hl 2; anchor 97.06 ยังไม่ swept)
+- **มติ 4 — เกตเทรด 0/2:** เกต 3 ✓ ทั้งคู่ · เกต 4 ✗ (1.207 / 1.194) · เกต 5 ✗ (2.053×A / 1.966×A) · ช่วง 3+4 ว่าง (−0.7445 / −1.5660) · MA200 > E_max +35.12% / +13.16%
+- **มติ 5 — SYM trigger 34.76 > dd20 kill 34.464** ⇒ ปิดที่ trigger ฆ่าขา dd20 ทันที; เหลือขา 1D ถึง 12-23 · roll นิ่ง: SYM หลุด 01-04 · PFG หลุดหลังปิด 12-24
+- **มติ 6 — ข่าว delta = 0 เหตุการณ์ / 0 ชื่อ** (EDGAR 17 CIK: 10 ชื่อ = 0 filing)
+- **มติ 7 — tech แก้ leader 2 จุด:** SYM ใต้ MA200 = 157 แท่ง (leader 60) · PFG close ในใบสั่งงาน 93.22 = ค่าเก่า 12-15 (ใช้ 95.77)
+- **ไม่แตะ** `ingest/trade_planning.md` · `ingest/manual_stops.json` · `shared/strategy-contrarian.md` · **0 ออเดอร์**
+- memo `reports/leader/2026-12-21-DAILY.md` · calc `data/2026-12-21-leader-gate-r27.json` + `data/2026-12-21-leader-roll-r27.json` · `ingest/watchlist_contrarian.md`
+
+**Leader comments (รอบ 27):**
+- **SYM:** ชื่อนี้ยกระดับ formal ครั้งแรก ([A] ปิดเหนือ 33.13 + volR 1.1574) — แต่ **anchor ใหม่ 34.76 อยู่เหนือระดับที่ทำให้ dd20 ตาย (34.464)** ⇒ สัญญาณที่ทำให้ TRIGGERED มาพร้อมกับวันที่ kill gate 1 ของตัวเอง: เหลือเวลาแค่ 1-2 เซสชัน (ขา 1D ถึง 12-23) · และเกตเทรดยังปฏิเสธ (R:R 1.207 · reward 2.053×A · ช่วงว่าง) ⇒ **TRIGGERED ที่ไม่มีความหมายเชิงเทรด**
+- **PFG:** hl 2 ทำให้ TRIGGERED [B] — แต่ [B] เป็น structure ล้วน (ไม่ต้องมีปริมาณ) และเกต 1 อยู่บนขา 1D สองขาที่หมด 12-23/12-24 ⇒ **ถ้าไม่มี 1D ≤−8% ใหม่หรือราคาลงถึง 89.43 = หลุด watchlist หลัง 12-24**
+- **AMD · ARM:** เด้ง 3 วันติด (AMD +21.98% สองวันก่อน · ARM +23.13%) ทำให้ dd20 ยุบเป็น −0.5% / −0.04% ⇒ **เกต 1 ตายเพราะราคาขึ้น ไม่ใช่เพราะเวลา** — ยืนยัน Finding 12-04 (ขา dd20 กับขา 1D หมดพร้อมกันเมื่อราคากลับตัว)
+- **22 รอบในโหมด · 0 ELIGIBLE · 0 ไม้ · equity $993.69 ไม่เปลี่ยนตั้งแต่ 2026-11-02** ⇒ ข้อเสนอ (จ) เลิกใช้โหมดยังยืน — รอผู้ใช้ตัดสิน (ก)–(จ)
