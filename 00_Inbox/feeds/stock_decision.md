@@ -3,10 +3,10 @@ title: "stock_decision.md"
 type: source
 status: active
 agent: leader
-created: 2026-12-18
-updated: 2026-12-18
-source_mtime: 2026-12-18 11:00 UTC
-source_sha256: 63df167ec995dc32
+created: 2026-12-21
+updated: 2026-12-21
+source_mtime: 2026-12-21 03:04 UTC
+source_sha256: 0372f5632200172c
 tags:
   - source/feed
   - domain/trading
@@ -15,7 +15,7 @@ related:
 source: "workspace/ingest/stock_decision.md"
 ---
 
-> 🔁 สำเนาอัตโนมัติจาก `workspace/ingest/stock_decision.md` (mtime 2026-12-18 11:00 UTC) — **ห้ามแก้ด้วยมือ** ระบบเขียนทับจากต้นฉบับ
+> 🔁 สำเนาอัตโนมัติจาก `workspace/ingest/stock_decision.md` (mtime 2026-12-21 03:04 UTC) — **ห้ามแก้ด้วยมือ** ระบบเขียนทับจากต้นฉบับ
 > ตาราง DEC-* — ผลตัดสินต่อชื่อ
 
 # Stock Decision Log
@@ -45,11 +45,15 @@ source: "workspace/ingest/stock_decision.md"
 | `finance easy exp` | งบย่อ "ต่อสินทรัพย์ 100" + ข้อได้เปรียบเชิงแข่งขัน (ดูวิธีอ่านด้านล่าง) |
 | `revision_of` | `decision_id` ที่แถวนี้มาแทน (ว่างถ้าเป็นแถวแรก) — verdict ต้องเป็นคำเดียวในชุด SELECT/WATCH/REJECT |
 
-## เกณฑ์ที่ใช้ (rev 2026-11-01)
+## เกณฑ์ที่ใช้ (rev 2026-12-21 — tech gate 7 → 5)
+
+> **2026-12-21 (ผู้ใช้สั่ง):** เกต `tech ≥ 7` → **`tech ≥ 5`** · **สูตรคะแนนไม่เปลี่ยน** (`avg = (N+F+T)/3`) · เกตอื่นคงเดิมทุกข้อ
+> ที่มา: ผู้ใช้สั่งในแชท "ลด weight ของ technical ลงเหลือ 5 แล้ว scan ใหม่" (ยืนยันผ่านปุ่ม: "ลดเกต tech จาก T≥7 → T≥5 (ไม่แตะสูตรคะแนน)")
+> มีผลกับ: การคัดรายชื่อรอบ 2026-12-21 เป็นต้นไป · **ไม่** แก้ย้อนหลังแถวเก่า (append-only)
 
 1. ซื้อได้ภายในเพดานน้ำหนัก 20% ของ equity (หุ้นเต็มหรือเศษหุ้น)
 2. `avg ≥ 7.5`
-3. `tech ≥ 7`
+3. `tech ≥ 5`  ← (เดิม `tech ≥ 7` ถึง 2026-12-18)
 4. `finance ≥ 7`
 5. `R:R ≥ 2.0` ที่โซนเข้า + stop + target จริง (ไม่ใช่ target แบบ view)
 6. `stop ≥ 1 ATR` (กัน noise) และ correlation กับไม้ที่มี ≤ 0.5
