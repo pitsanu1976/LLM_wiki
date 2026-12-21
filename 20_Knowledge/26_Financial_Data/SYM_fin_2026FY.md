@@ -3,7 +3,7 @@ title: "SYM — งบ FY2026 (Symbotic)"
 type: source
 status: active
 created: 2026-12-18
-updated: 2026-12-18
+updated: 2026-12-21
 agent: finance
 ticker: SYM
 period: 2026-FY
@@ -14,7 +14,7 @@ tags:
 
 # SYM (Symbotic Inc.) — งบ FY2026 (สิ้นสุด 2026-09-26)
 
-**งวด:** FY2026 สิ้นสุด **2026-09-26** · Form **10-K** · **audited** (Deloitte & Touche LLP) · acc **`0001837240-26-000049`** · filed **2026-11-23T21:06:57Z** · เปิดอ่านเอง 2026-12-18
+**งวด:** FY2026 สิ้นสุด **2026-09-26** · Form **10-K** · **audited** (**Grant Thornton LLP**, PCAOB ID 248, ลงนาม Boston 23-11-2026, *"auditor since 2021"*) · acc **`0001837240-26-000049`** · filed **2026-11-23T21:06:57Z** · เปิดอ่านเอง 2026-12-18 · **แก้ไข 2026-12-21:** ฉบับก่อนเขียน "Deloitte & Touche LLP, San Jose, May 26, 2026" — ตรวจ 10-K แล้วไม่มีคำว่า Deloitte (0 hit) ⇒ **ไม่มีการเปลี่ยนผู้สอบบัญชี**
 **ราคาอ้างอิง:** close **2026-12-17 = 32.72** (SIP, leader-calc) · **mcap 19,818.6 M$** = 605,703,440 หุ้น (10-K cover ณ 2026-11-20: A 130,791,113 + V-1 71,353,131 + V-3 403,559,196) × 32.72
 รายงานเต็ม: `workspace/reports/finance/2026-12-18-SYM.md` · [[SYM]] · [[trading-finance-moc]]
 
@@ -78,3 +78,18 @@ Q1 189.5 (30.08%) · Q2 218.0 (32.22%) · Q3 **−164.6** (−22.84%) · Q4 **35
 - **Management:** CTO James Kuffner → Symbotic Fellow (effective 12-03), CTO ใหม่ Moses \"Teddy\" Ort (8-K `0001837240-26-000053`, 12-08, Items 5.02/7.01)
 - **verdict (2026-12-18):** ไม่ถูกทำลาย · กลาง (กลาง-ล่าง) · ข้อกล่าวหา backlog/related-party = ยังตัดสินไม่ได้บางส่วน
 - **EDGAR 2026-12-17 21:00Z → 2026-12-18 10:50Z:** 0 รายการ (ล่าสุด Form 144 `0001950047-26-012370` 12-16T21:32:48Z)
+
+## อัปเดต 2026-12-21 (RESCAN-T5 · EDGAR scan 03:40Z · ราคา close 2026-12-18 = 34.06, Alpaca SIP)
+
+**EDGAR 16-12 → 21-12 03:40Z: 0 รายการใหม่** (ล่าสุดยังเป็น Form 144 16-12) · รายงานรอบ: `workspace/reports/finance/2026-12-21-RESCAN-T5.md`
+
+**ข้อเท็จจริงใหม่จาก 10-K FY2026 ที่เพิ่งอ่านเพิ่ม (Note 22 Subsequent Events / Item 9A / Note 15):**
+- **Walmart EMAA 29-10-2026:** commitment ซื้อใหม่ **~$6.0B** (Initial Commitment) + **Walmart อุดหนุน R&D $125.0M** (DPA) · *"could increase future remaining performance obligations by … up to $6.9 billion in the first quarter of fiscal year 2027"* ⇒ **calc: RPO pro-forma ~29.2B → Walmart ~59.5% / Exol 39.4% (2 ราย ~98.9%) ⇒ concentration เพิ่ม ไม่ลด** · EMAA มีสูตรคำนวณจำนวนเงินที่ Walmart ต้องจ่ายถ้าซื้อน้อยกว่าที่รับปาก
+- **cellumation GmbH** (06-10-2026): cash **$98.0M** + contingent **≤$25.0M** (หุ้น Class A) ⇒ cash หลังดีล ~1,927 M$
+- **ICFR:** management + **Grant Thornton attestation แบบ unqualified** ณ 26-09-2026 · **material weakness เดิม (timing of cost of revenue → revenue ตาม percentage-of-completion) = remediated** — ประเด็นเดียวกับที่ SEC ขอเอกสาร
+- **Exol Commercial Agreement initial term หมด 23-07-2027** (ต่อได้ 2 ปีถ้า SOW ยังไม่ครบ) · commitment $7.5B/6 ปี
+- **Related party (Note 15):** C&S Wholesale Grocers (CEO Cohen เป็น Executive Chairman/ผู้ถือหุ้นใหญ่) revenue **9.5 (FY26) / 12.2 (FY25) / 58.9 (FY24) M$** (−84% ใน 2 ปี) · AR จาก Exol 3.3 (2025: 13.1) · deferred revenue จาก Exol 88.4 (2025: 142.7) · **SYM ใส่เงินเข้า Exol 111.0 (FY26) / 78.8 / 83.1 M$**
+- **Concentration (ตาราง 10-K):** Customer A = **86.7% ของรายได้ FY2026** (84.6 / 86.9) · **AR: A 54.5% + B 25.5% = 80.0%**
+- **Form 4 14-12 (`0001628280-26-079062`, event 11-12):** **กรรมการ Stephen G. Pagliuca ซื้อ 100,000 Class A — 68,252 @ wavg $31.7579 + 31,748 @ $32.4087 ≈ $3.196M (wavg $31.9645)** ผ่าน LLC · ตรงข้าม: Kane ขาย 25,000 @ $39.6961 (04-12) · Krasnow ขาย 2,000 @ ~$37–39 (07-12) · Form 3 Sonar/SoftBank 11-12: 9,877,500 Class A
+- **F score (รอบ 2026-12-21): 6/10** · verdict คงเดิม "ไม่ถูกทำลาย · กลาง-ล่าง"
+- **ราคา 21-12:** mcap **20,630.3 M$** (605,703,440 × 34.06) · P/E GAAP **162.2x** / adj **64.3x** · P/B **16.72x** · EV/adj EBITDA **52.6x** · FCF yield 2.89% · เพดาน 5% mcap = 1,031.5 M$

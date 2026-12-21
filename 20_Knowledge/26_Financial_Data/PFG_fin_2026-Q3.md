@@ -3,7 +3,7 @@ title: "PFG — งบ 2026 Q3"
 type: source
 status: active
 created: 2026-12-14
-updated: 2026-12-14
+updated: 2026-12-21
 agent: finance
 ticker: PFG
 period: 2026-Q3
@@ -65,5 +65,14 @@ Links: [[PFG]] · [[trading-finance-moc]]
 - verdict: **ไม่ถูกทำลาย · กลาง** (ไม่เปลี่ยน) — งบล่าสุด 2026-09-30 ยังเป็นก่อนเหตุ cyber
 
 รายงานรอบ: `workspace/reports/finance/2026-12-15-PFG.md`
+
+## อัปเดต 2026-12-21 (RESCAN-T5 · EDGAR scan 03:40Z · CourtListener 21-12 · ราคา close 2026-12-18 = 95.77)
+
+- **EDGAR 16-12 → 21-12 03:40Z: 0 รายการ** (ล่าสุด 8-K `0001104659-26-137427` 15-12T22:23Z Items 5.04, 9.01 = BTR/D&O blackout, *"ending date … not yet known"*) · **ไม่มี Item 1.05** · รายงานรอบ: `workspace/reports/finance/2026-12-21-RESCAN-T5.md`
+- **คำฟ้องรวมเป็น 6 คดี federal (S.D. Iowa)** — เดิมรายงานไว้ 3: เพิ่ม **Felder 4:26-cv-00549 (16-12, 53 หน้า, data-breach class)** · **Kenny 4:26-cv-00551 (16-12, 27 หน้า)** · **Cole 4:26-cv-00558 (18-12, Nature 360 P.I., Cause 15:0045 FTC Act — คดีแรกที่ยก FTC Act)** · ทั้ง 3 ERISA (Culp 00537 · Smith 00540 · St John 00541) — **Principal สละการส่งหมาย 16–17/12 ⇒ answer due 2027-02-16** · *Boor v. PFG* เป็นคดี ERISA ปี 2026 ก่อนเหตุ ⇒ ไม่นับ
+- **ขอบเขตข้อมูล: ยังไม่รู้** — หน้า `principal.com/service-update` **อัปเดต 12-18** (เปิดเอง 21-12): claims จ่าย (มี disability บางรายการสะดุดชั่วคราว) · trading/asset management ทำงาน · *"investigation into the data potentially involved is ongoing"* ⇒ ไม่มีจำนวน/ประเภท/วันแจ้ง · **DOL: ไม่มีเอกสารปฐมภูมิ (มีแต่ถ้อยคำในคำฟ้อง St John) ⇒ ตรวจไม่ได้**
+- **แผน sponsor ที่ประกาศ blackout (ทุติยภูมิ):** AmEx · McCormick · Casey's · First Community Bankshares · Stanley Black & Decker (8-K 14-12) · Fidelity National Financial
+- **ทุติยภูมิที่ไม่ยืนยัน:** claimdepot ระบุมีผู้ขายข้อมูล Principal ~2.2GB ลงประกาศ **28-09-2026** (ก่อนเหตุ) — ไม่มีเอกสารปฐมภูมิ
+- **F score (รอบ 2026-12-21): 7/10** · verdict "ไม่ถูกทำลาย · กลาง-ล่าง" (คงเดิม) · mcap **20,339.3 M$** (× 95.77) · **P/E 10.29x** · **P/B 1.72x** · เพดาน 5% = 1,017.0 M$ · scenario 50/150/350/700 M$ = 0.25/0.74/1.72/3.44%
 
 [[PFG]] · [[trading-finance-moc]]
