@@ -3,7 +3,7 @@ title: "PFG — งบ 2026 Q3"
 type: source
 status: active
 created: 2026-12-14
-updated: 2026-12-21
+updated: 2026-12-22
 agent: finance
 ticker: PFG
 period: 2026-Q3
@@ -85,6 +85,18 @@ Links: [[PFG]] · [[trading-finance-moc]]
 - **หนี้ครบ 12 เดือน ณ 30-09-2026:** notes **3.1% $350.0M due พ.ย. 2026** (*"next maturity occurring in November 2026"*) + ST debt 177.6 = **527.6 M$** · facility $900M **ยืดถึง ก.ย. 2031** (เดิม ต.ค. 2027) · contingent funding agreements $500M (มี.ค. 2025) + $350M (มี.ค. 2018) ใช้ได้ 30 ปี
 - **Blackout สิ้นสุด 15-12 — แก้ความเข้าใจเดิม:** 8-K `...137427` Item 5.04: *"The Blackout Period began December 3, 2026 and ended as of December 15, 2026"* · Item 8.01: *"all customers are able to log into their accounts and view account balances, and Retirement customers can transact"* แต่ *"continues to work to restore full functionality"* · **0 hit "1.05"** · เอกสารมี Item 5.04 + 8.01 + 9.01 (field `items` ของ EDGAR แสดงแค่ 5.04,9.01)
 - **สำรอง/impairment:** 10-Q Q3-2026 (งวดถึง 30-09, ก่อนเหตุ) **0 hit "cyber"/"unauthorized"** · Note 15: *"generally not able to estimate the possible loss or range of loss"* · *"could… establish accruals in amounts that we could not estimate as of September 30, 2026"* ⇒ **ไม่มี accrual จากเหตุในงบ**
+- **verdict คงเดิม:** ไม่ถูกทำลาย · กลาง-ล่าง · F 7/10
+
+## อัปเดต 2026-12-22 10:24Z (DAILY-2026-12-22 · ยืนยัน + ตัดสินจำนวนคดี + ข้อ 4 ที่ close 12-21)
+
+- **EDGAR 2026-12-21 21:00Z → 2026-12-22 10:22Z: 0 รายการ** (ล่าสุด 8-K `0001104659-26-137427` 15-12T22:23:45Z) · **8-K 12-15 โหลดเอง 10:26Z: 0 hit "1.05"** · ข้อความใหม่: *"believes that its rapid response efforts successfully contained the suspicious activity"* · *"does not believe the incident has had, or is reasonably likely to have, a material impact"* · *"continues to investigate the scope and impact"* · รายงานรอบ: `workspace/reports/finance/2026-12-22-PFG.md`
+- **จำนวนคดี = 6 คดี proposed class action ณ 2026-12-22** (ไม่ใช่ 5) — เกณฑ์: นับเลขคดีใน S.D. Iowa จากเหตุ 02–03-12-2026 · ไม่นับ Boor (คดี ERISA ปี 2026 ก่อนเหตุ) · ไม่พบ consolidate · ยังไม่มี class certified
+  - Culp 4:26-cv-00537 (09-12) · Smith 00540 (10-12) · St John 00541 (11-12) — จำเลย **Principal Life Insurance Co.** · ERISA
+  - Felder 00549 (16-12, 53 หน้า) · Kenny 00551 (16-12) — จำเลย **Principal Financial Group, Inc.**
+  - **Cole 00558 (18-12, 31 หน้า, Cause 15:0045 FTC Act — class action จริงตาม Law360 "Multi Party Litigation: Class Action"; summons issued 21-12; ผู้พิพากษา Stephen H. Locher)**
+  - ⇒ ตัวเลข news "at least five" = นับถึง 16-12 และขาด Cole (ยื่น 18-12) · แหล่ง: open-public-records (อัปเดต 2026-12-21 23:44 EST — ไม่มีคดี PFG เพิ่มหลัง 18-12 และไม่มีคดี PFG ในรายการยื่น 21-12) · Justia docket 4:2026cv00558 · Law360 case page · CourtListener RECAP iasd.96013
+- **ราคา 21-12 = 96.58** (+0.85%) ⇒ mcap **20,511.3 M$** (212,376,467 × 96.58) · **เพดาน 5% = 1,025.6 M$** · scenario 50/150/350/700 M$ = **0.24 / 0.73 / 1.71 / 3.41%** (view) · **P/E 10.38x** · **P/B 1.74x**
+- **ยืนยัน 6 ข้อ:** capex 9M-26 148.5 / 9M-25 63.6 / FY25 98.0 ⇒ TTM capex 182.9 · FCF TTM 5,352.0 (32.19%) · net debt 53.1 · maturity 12M 527.6 (3.1% notes 350.0 due พ.ย. 2026 + ST 177.6) · rating A- S&P / Baa1 Moody's / A- Fitch / a A.M. Best, outlook Stable ทั้ง 4 (review เม.ย.–มิ.ย. 2026) · blackout สิ้นสุด 15-12
 - **verdict คงเดิม:** ไม่ถูกทำลาย · กลาง-ล่าง · F 7/10
 
 [[PFG]] · [[trading-finance-moc]]

@@ -3,7 +3,7 @@ title: "SYM — งบ FY2026 (Symbotic)"
 type: source
 status: active
 created: 2026-12-18
-updated: 2026-12-21
+updated: 2026-12-22
 agent: finance
 ticker: SYM
 period: 2026-FY
@@ -103,6 +103,14 @@ Q1 189.5 (30.08%) · Q2 218.0 (32.22%) · Q3 **−164.6** (−22.84%) · Q4 **35
 - **Note 16 — accrual:** **ไม่มีจำนวน/ช่วงตัวเลข**; มีแต่ *"As of September 26, 2026, the Company had made appropriate provisions related to such matters"* · SEC request มา **พ.ย. 2026 = หลังวันงบ** · 0 hit `subpoena` / `Civil Investigative` / `reserve for litigation` / `accrued litigation` / `loss contingency`
 - **ประเมินเป็นเงินได้ = บางส่วน:** ≤ **3.25% ของ mcap (671.5 M$)** = unbilled AR 487.7 (**2.36%**) + equity Exol 149.5 (**0.72%**) + recall liability 34.3 (**0.17%**) — เป็นเพดานจากรายการในงบ ไม่ใช่ผลจากการสอบ · **deferred revenue 1,866.6 = 9.05% ไม่นับเป็นความเสียหาย** (ภาระให้บริการ/เงินรับแล้ว) · ค่าปรับ SEC/คดี **ประเมินไม่ได้**
 - **Guidance ยืนยันจากต้นทาง:** *"OUTLOOK For the first quarter of fiscal 2027, Symbotic expects revenue of $805 million to $825 million and adjusted EBITDA of $110 million to $120 million"* (8-K `0001837240-26-000047` EX-99.1) · 8-K หลังนั้นฉบับเดียว `0001837240-26-000053` (12-08) = CTO, **0 hit guidance/outlook/withdraw**
+- **verdict คงเดิม:** ไม่ถูกทำลาย · กลาง-ล่าง · F 6/10
+
+## อัปเดต 2026-12-22 10:22Z (DAILY-2026-12-22 · ยืนยัน + คิดข้อ 4 ใหม่ที่ close 12-21)
+
+- **EDGAR 2026-12-21 21:00Z → 2026-12-22 10:22Z: 0 รายการ** (ล่าสุด Form 144 `0001950047-26-012370` 16-12T21:32:48Z) · **ไม่มี 8-K ใดหลัง 12-08** ⇒ guidance ไม่ถูกถอน (ยืนยัน) · รายงานรอบ: `workspace/reports/finance/2026-12-22-SYM.md`
+- **ราคา close 21-12 = 34.42** (+1.06%) ⇒ mcap **20,848.3 M$** (605,703,440 หุ้น ปก 10-K ณ 20-11-2026: A 130,791,113 + V-1 71,353,131 + V-3 403,559,196 × 34.42) · **เพดาน 5% = 1,042.4 M$** · ประเมินได้ **671.5 = 3.22%** (unbilled AR 487.7 = 2.34% · equity Exol 149.5 = 0.72% · recall 34.3 = 0.17%) · deferred revenue 1,866.6 = 8.95% (ไม่นับ) · **Exol max exposure 1,453.5 = 6.97% ของ mcap** (ไม่ใช่ impairment)
+- **Valuation ที่ 34.42 (calc):** P/E GAAP **163.9x** / adj **64.9x** · P/B **16.90x** (equity 1,233.9; parent 733.1 = 28.44x) · EV **18,823.2** · EV/EBITDA **133.1x** / EV/adj EBITDA **53.2x** · FCF yield **2.86%**
+- **ตรวจจ้ำ 10-K รอบนี้:** 2 hit `voluntary request` · 1 hit *"had made appropriate provisions related to such matters"* (ไม่ระบุจำนวน) · 2 hit *"cannot provide an estimate of the possible loss or range of loss"* · warranty reserve 31,935 → **88,798** (FY25→FY26) · Customer A **86.7%** (FY25 84.6%)
 - **verdict คงเดิม:** ไม่ถูกทำลาย · กลาง-ล่าง · F 6/10
 
 [[SYM]] · [[trading-finance-moc]]
