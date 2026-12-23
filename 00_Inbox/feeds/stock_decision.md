@@ -3,10 +3,10 @@ title: "stock_decision.md"
 type: source
 status: active
 agent: leader
-created: 2026-12-22
-updated: 2026-12-22
-source_mtime: 2026-12-22 10:58 UTC
-source_sha256: 1259fedf5c7d135f
+created: 2026-12-23
+updated: 2026-12-23
+source_mtime: 2026-12-23 10:59 UTC
+source_sha256: 570718e88d0b494f
 tags:
   - source/feed
   - domain/trading
@@ -15,7 +15,7 @@ related:
 source: "workspace/ingest/stock_decision.md"
 ---
 
-> 🔁 สำเนาอัตโนมัติจาก `workspace/ingest/stock_decision.md` (mtime 2026-12-22 10:58 UTC) — **ห้ามแก้ด้วยมือ** ระบบเขียนทับจากต้นฉบับ
+> 🔁 สำเนาอัตโนมัติจาก `workspace/ingest/stock_decision.md` (mtime 2026-12-23 10:59 UTC) — **ห้ามแก้ด้วยมือ** ระบบเขียนทับจากต้นฉบับ
 > ตาราง DEC-* — ผลตัดสินต่อชื่อ
 
 # Stock Decision Log
@@ -1113,3 +1113,29 @@ source: "workspace/ingest/stock_decision.md"
 - **SYM:** ผ่านไป 1 แท่งแล้ว trigger [A] ยังไม่เกิด — และเมื่อ close 34.42 เหลือระยะถึง kill level เกต 1 เพียง **0.020×ATR** ⇒ เกต 1 ของชื่อนี้จะถูกตัดสินด้วยราคาในวันเดียว (ปิด > 34.464 = ตาย) หรือด้วยปฏิทิน (12-23) · **TRIGGERED [B] ไม่มีความหมายเชิงเทรด** เพราะเป็น structure ล้วนและเกต 4/5 ยังปฏิเสธ (R:R 1.057 · reward 2.010×A)
 - **PFG:** แท่งกลับตัว 3/3 ดัน anchor ขึ้นเป็น 97.235 (เหนือกว่าเดิม 0.162×A) ⇒ trigger ยากขึ้น · hl 3 ยาวขึ้นแต่ **ขา dd20 ไม่มีอยู่จริง** ⇒ เกต 1 ทั้งหมดอยู่บนขา 1D สองแท่งที่หมด 12-23/12-24 ⇒ **ถ้าไม่มี 1D ≤−8% ใหม่ = หลุด watchlist หลังปิด 12-24**
 - **ไม่เปลี่ยนข้อสรุป:** 23 รอบในโหมด · 0 ELIGIBLE · 0 ไม้ · equity $993.69 ไม่เปลี่ยนตั้งแต่ 2026-11-02 ⇒ ข้อเสนอ **(จ) เลิกใช้โหมด** ยังยืน — รอผู้ใช้เลือก (ก)–(จ)
+
+
+## รอบ DAILY-2026-12-23 (WATCHLIST BUILDER · รอบที่ 29 · แท่งปิด 2026-12-22 · 0 ELIGIBLE · 1 TRIGGERED [B] (PFG) · 1 WATCH (SYM) · watchlist 2→2)
+
+| decision_id | round | date | stock | news_id | finance_id | tech_id | N | F | T | avg | ผลคัด | ตกเพราะ | verdict | plan_id | finance easy exp | revision_of |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| DEC-20261223-01 | DAILY-2026-12-23 | 2026-12-23 | SYM | MISSING | MISSING | MISSING | — (โหมด watchlist ไม่ให้ N) | 6.0 | 6.6 | — | **WATCH** (หลุดจาก TRIGGERED [B]) | **hl 0** — low 33.38 < 34.15 (lower low −0.368×A) ⇒ ขา [B] ขาด · แท่ง 12-22 ไม่ใช่แท่งกลับตัว (1/3: close 34.03 < open 34.04 · close < 34.42) · [A] ตก (close 34.03 < anchor **34.76** · volR **0.8549** · H 34.5725 ไม่แตะ anchor −0.090×A) · anchor คง 34.76 · hl ถัดไป low > **33.38** ⇒ hl 1 · ปิด > **34.76** + vol ≥ **3,303,635** · S-thr **44.2406** (slope20 −4.153% ตกขา · 3/242) · **เกต 3 ✓ 1.769×A · เกต 4 ✗ R:R 1.221 · เกต 5 ✗ 2.161×A** · ช่วง 3+4 −0.5905 · hi20−B 6.090×A · ATR ต้อง ≤1.701 (−18.8%) · MA200 44.2688 > E_max +34.65% · dd20 **−21.007% ✓** kill 34.464 = 0.207×A เหนือ close · ขา 1D 12-10 วันสุดท้าย 12-23 · roll นิ่งตาย 01-04 | — | F 6/10: FCF FY2026 595.9 M$ (21.24%) · net cash 2,025.1 · หนี้ 0 · guidance Q1 FY2027 คงอยู่ · ความเสียหายประเมินได้บางส่วน 3.26% mcap (mcap 20,612.1 M$ @34.03) · Note 16 = voluntary request (0 hit subpoena) · EDGAR 0 รายการ | — |
+| DEC-20261223-02 | DAILY-2026-12-23 | 2026-12-23 | PFG | MISSING | MISSING | MISSING | — (โหมด watchlist ไม่ให้ N) | 7.0 | 6.85 | — | **TRIGGERED [B]** | แท่ง 12-22 กลับตัว 3/3 (close 97.45 > open 97.015 · CIR 94.6% · close > 96.58) + H 97.53 > 97.235 ⇒ **anchor 97.53** · [A] ไม่ยิง (volR **0.5407** · 1,036,650 หุ้น = 54.1% ของ 1,913,900) · **hl 4** (step +0.56 = 0.140×A) · hl ถัดไป low > **96.06** ⇒ hl 5 · ปิด > **97.53** (+0.082%) + vol ≥ **1,913,900** · S-thr **106.0657** (slope +0.864% ผ่าน · 12/242 · แท่ง 2 ≥ 106.1555) · **เกต 3 ✓ 2.098×A · เกต 4 ✗ R:R 0.855 · เกต 5 ✗ 1.793×A** · ช่วง 3+4 −1.4528 · hi20−B 5.684×A · ATR ต้อง ≤3.031 (−24.2%) · MA200 105.984 > E_max +13.22% · dd20 −12.828% ✗ · ขา 1D 12-10 ถึง 12-23 · 12-11 ถึง 12-24 ⇒ **0 ขาเกต 1 ตั้งแต่ 12-28** | — | F 7/10: FCF TTM 5,352.0 (32.19%) · net debt 53.1 · หนี้ 12M 527.6 · **ไม่มี Item 1.05** · **6 คดี proposed class action** · scenario 0.24–3.38% mcap (view) · **Form 4 ×20 12-22 = RSU grant ล้วน (code A, $0, 7,022 หุ้น) ไม่มี insider ซื้อ/ขาย** · EDGAR 0 รายการ | — |
+
+**หมายเหตุรอบ DAILY-2026-12-23 (WATCHLIST BUILDER §10 · ไม่เทรด ไม่คำนวณ size · รอบที่ 29):**
+- **โหมด WATCHLIST BUILDER — 0 ออเดอร์ · ไม่คำนวณ size · ไม่ตั้ง armed level · ไม่เรียก `alpaca_order.py`** · equity **$993.69** · positions 0 · cash 100% ≥ reserve $198.74 · risk_used 0.00% · open orders 0 (GET 10:56:03Z)
+- **แท่งปิดล่าสุด 2026-12-22 (SIP, leader 09:46Z · `data/2026-12-23-leader-watchcalc.json` ตรงกับ tech 16/16):** SYM **34.03** (−1.133%, volR 0.8549, CIR 54.5) ATR 2.0943 (6.15%) hi20 43.08 dd20 −21.007% MA200 44.2688 slope20 −4.153% ใต้ MA200 159 แท่ง ‖ PFG **97.45** (+0.901%, volR 0.5407, CIR 94.6) ATR 3.9992 (4.10%) hi20 111.79 dd20 −12.828% MA200 105.984 slope20 +0.864% ใต้ 9 แท่ง ‖ AMD 475.64 (−5.803%, dd20 −7.757%) ‖ ARM 187.13 (−5.106%, dd20 −6.29%) ‖ NVDA 134.93 (−4.603%, dd20 −15.658%) · **SMH −4.74% · SPY −0.38% · XLF +0.546%**
+- **มติ 1 — SYM: TRIGGERED [B] → WATCH** (hl 2 → 0 จาก lower low 33.38 < 34.15 · anchor คง 34.76 · [A] ตกที่ราคา+ปริมาณ)
+- **มติ 2 — PFG: คง TRIGGERED [B] · anchor 97.235 → 97.53 · hl 4** (แท่งกลับตัว 3/3 · CIR 94.6% · [A] ไม่ยิงเพราะ volR 0.5407)
+- **มติ 3 — เกตเทรด 0/2 (รอบที่ 23 ติด · ปิดเชิงโครงสร้าง):** เกต 3 ✓ ทั้งคู่ (1.769×A / 2.098×A) · เกต 4 ✗ (1.221 / 0.855) · เกต 5 ✗ (2.161×A / 1.793×A) · ช่วง 3+4 ว่าง (−0.5905 / −1.4528) · hi20−B 6.090×A / 5.684×A (<7.5) · MA200 > E_max +34.65% / +13.22%
+- **มติ 4 — เกต 1 เป็นปฏิทิน:** SYM kill 34.464 = 0.207×A เหนือ close (ปิดเกิน = ขา dd20 ตาย) + ขา 1D วันสุดท้าย 12-23 · PFG ผ่านด้วย 1D 2 ขาเท่านั้น ⇒ **0 ขาตั้งแต่ 12-28** · roll นิ่ง: SYM ตาย 01-04 · PFG 12-28
+- **มติ 5 — ข่าว delta = 0 เหตุการณ์ / 0 ชื่อ:** EDGAR 17 CIK (09:51:24Z) ⇒ AMAT Form 4 ×6 · EROC Form 4 ×4 (insider) · SYM/PFG = 0 · **CBRS −9.54% = ร่าง ก.ม. export control + SMH −4.74% ⇒ sector beta/policy ⇒ เกต 2 ยังตก** · NVDA S&P AA→AA- 12-22 20:46Z · Huang No Priors
+- **มติ 6 — finance ยืนยัน (0 เอกสารใหม่):** SYM F 6/10 (ความเสียหาย 3.26% mcap บางส่วน · headroom 359.1 M$) · PFG F 7/10 · **Form 4 ×20 12-22 = RSU grant ล้วน (news นับไม่ครบ — finance แก้)**
+- **มติ 7 — tech ตรง leader 16/16 ไม่มีข้อแก้** · **PM r29 ruling:** dd20 ใช้แบบ rolling (ไม่ใช่ event-expiry ผูก high เดิม)
+- **ไม่แตะ** `ingest/trade_planning.md` · `ingest/manual_stops.json` · `shared/strategy-contrarian.md` · **0 ออเดอร์**
+- memo `reports/leader/2026-12-23-DAILY.md` · calc `data/2026-12-23-leader-gate-r29.json` (`scripts/leader_r29_gate.py`) + `data/2026-12-23-leader-roll-r29.json` · `ingest/watchlist_contrarian.md`
+
+**Leader comments (รอบ 29):**
+- **SYM:** ขา higher-low ถูกล้างด้วย lower low แท่งเดียว (−1.13% ในวันที่ SMH −4.74%) ⇒ กลับเป็น WATCH — และ **เหลือขาเกต 1 ขาเดียว (dd20) ซึ่งอยู่เหนือ close แค่ 0.207×ATR** ⇒ ชื่อนี้จะถูกตัดสินด้วยราคา (ปิด > 34.464 = ตาย) หรือปฏิทิน (วันนี้ขา 1D หมด) ก่อนที่ trigger 34.76 จะเอื้อมถึง
+- **PFG:** hl 4 + anchor 97.53 ที่อยู่ห่าง close 0.020×ATR — trigger [A] ใกล้จริง แต่ **ปริมาณลด 4 แท่งติด (0.69× mean50)** และขาเกต 1 หมด 12-28 ⇒ ทางที่น่าจะเกิดก่อนคือ **หลุด watchlist ด้วยปฏิทิน** ไม่ใช่ด้วยราคา
+- **ไม่เปลี่ยนข้อสรุป:** 24 รอบในโหมด · 29 รอบทั้งหมด · 0 ELIGIBLE · 0 ไม้ · equity $993.69 ไม่เปลี่ยนตั้งแต่ 2026-11-02 ⇒ ข้อเสนอ **(จ) เลิกใช้โหมด** ยังยืน — รอผู้ใช้เลือก (ก)–(จ)
