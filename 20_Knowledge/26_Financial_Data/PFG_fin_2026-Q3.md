@@ -3,7 +3,7 @@ title: "PFG — งบ 2026 Q3"
 type: source
 status: active
 created: 2026-12-14
-updated: 2026-12-22
+updated: 2026-12-24
 agent: finance
 ticker: PFG
 period: 2026-Q3
@@ -97,6 +97,17 @@ Links: [[PFG]] · [[trading-finance-moc]]
   - ⇒ ตัวเลข news "at least five" = นับถึง 16-12 และขาด Cole (ยื่น 18-12) · แหล่ง: open-public-records (อัปเดต 2026-12-21 23:44 EST — ไม่มีคดี PFG เพิ่มหลัง 18-12 และไม่มีคดี PFG ในรายการยื่น 21-12) · Justia docket 4:2026cv00558 · Law360 case page · CourtListener RECAP iasd.96013
 - **ราคา 21-12 = 96.58** (+0.85%) ⇒ mcap **20,511.3 M$** (212,376,467 × 96.58) · **เพดาน 5% = 1,025.6 M$** · scenario 50/150/350/700 M$ = **0.24 / 0.73 / 1.71 / 3.41%** (view) · **P/E 10.38x** · **P/B 1.74x**
 - **ยืนยัน 6 ข้อ:** capex 9M-26 148.5 / 9M-25 63.6 / FY25 98.0 ⇒ TTM capex 182.9 · FCF TTM 5,352.0 (32.19%) · net debt 53.1 · maturity 12M 527.6 (3.1% notes 350.0 due พ.ย. 2026 + ST 177.6) · rating A- S&P / Baa1 Moody's / A- Fitch / a A.M. Best, outlook Stable ทั้ง 4 (review เม.ย.–มิ.ย. 2026) · blackout สิ้นสุด 15-12
+- **verdict คงเดิม:** ไม่ถูกทำลาย · กลาง-ล่าง · F 7/10
+
+## อัปเดต 2026-12-24 10:24Z (DAILY-2026-12-24 · ยืนยัน + ข้อ 4 ที่ close 12-23 + ตรวจ notes 350.0 ซ้ำ)
+
+- **EDGAR 2026-12-23 21:00Z → 2026-12-24 10:16Z: 0 รายการ** (ฉบับล่าสุด Form 4 `0001126328-26-000272` 22-12T20:55:21Z) · **8-K ล่าสุด `0001104659-26-137427` 15-12T22:23:45Z (reportDate 10-12) — 0 hit Item 1.05** · รายงานรอบ: `workspace/reports/finance/2026-12-24-PFG.md`
+- **price close 23-12 = 97.92** (+0.48%) ⇒ mcap **20,795.9 M$** (212,376,467 หุ้น ปก 10-Q ณ 22-10-2026) · เพดาน 5% **1,039.8 M$** · scenario 50/150/350/700 = **0.24 / 0.72 / 1.68 / 3.37%** · P/E **10.52x** · P/B **1.76x**
+- **notes 3.1% 350.0 ครบกำหนด พ.ย. 2026 — ตรวจซ้ำถึง 10:16Z วันนี้ ยังไม่พบเอกสารยืนยันการชำระ/รีไฟแนนซ์** (submissions 29 รายการตั้งแต่ 01-11-2026 ไม่มี item 2.03/1.01 · 10-Q ณ 30-09 ระบุ *"next maturity occurring in November 2026"*)
+- **8-K 11-12 (`0001104659-26-136606`, report 09-12) โหลดข้อความเอง 10:18Z:** First Amendment to Amended and Restated Five-Year Credit Agreement — เดิม 900 → Tranche A 450 (PLIC) + Tranche B 450 (PLIC/Company/PFSI) · **0 hit "November 2026" / "3.1%" / "2026 Notes"** ⇒ ไม่ใช่หลักฐานเรื่อง notes
+- **ข้อมูล EDGAR ไม่ตรงกัน (บันทึกไว้):** `items` field ของ 8-K 12-15 = `5.04,9.01` แต่เนื้อหาเอกสารมี Item 8.01 (1 hit 5.04 + 2 hit 8.01) · 0 hit 1.05 ทั้งสองทาง
+- **จำนวนคดี = 6 (secondary ถึง 12-22)** · docket วันนี้ตรวจไม่ได้ (CourtListener API **401** · Justia **403**) ⇒ "ไม่พบหลักฐานคดีที่ 7" ไม่ใช่ "ยืนยันแล้ว" · ข่าวทนาย BG&G ฉบับที่ 3 (12-23) ระบุเองว่า *"as of December 15, 2026 … has not filed"* ⇒ ไม่นับเป็นคดี
+- **ยืนยันตัวเลขเดิม:** FCF TTM **5,352.0 (32.19%)** · net debt **53.1** · maturity 12M **527.6** · rating **A-/Baa1/A-/a Stable** · blackout สิ้นสุด 15-12
 - **verdict คงเดิม:** ไม่ถูกทำลาย · กลาง-ล่าง · F 7/10
 
 [[PFG]] · [[trading-finance-moc]]

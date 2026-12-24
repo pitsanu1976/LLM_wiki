@@ -3,7 +3,7 @@ title: "SYM — งบ FY2026 (Symbotic)"
 type: source
 status: active
 created: 2026-12-18
-updated: 2026-12-22
+updated: 2026-12-24
 agent: finance
 ticker: SYM
 period: 2026-FY
@@ -111,6 +111,16 @@ Q1 189.5 (30.08%) · Q2 218.0 (32.22%) · Q3 **−164.6** (−22.84%) · Q4 **35
 - **ราคา close 21-12 = 34.42** (+1.06%) ⇒ mcap **20,848.3 M$** (605,703,440 หุ้น ปก 10-K ณ 20-11-2026: A 130,791,113 + V-1 71,353,131 + V-3 403,559,196 × 34.42) · **เพดาน 5% = 1,042.4 M$** · ประเมินได้ **671.5 = 3.22%** (unbilled AR 487.7 = 2.34% · equity Exol 149.5 = 0.72% · recall 34.3 = 0.17%) · deferred revenue 1,866.6 = 8.95% (ไม่นับ) · **Exol max exposure 1,453.5 = 6.97% ของ mcap** (ไม่ใช่ impairment)
 - **Valuation ที่ 34.42 (calc):** P/E GAAP **163.9x** / adj **64.9x** · P/B **16.90x** (equity 1,233.9; parent 733.1 = 28.44x) · EV **18,823.2** · EV/EBITDA **133.1x** / EV/adj EBITDA **53.2x** · FCF yield **2.86%**
 - **ตรวจจ้ำ 10-K รอบนี้:** 2 hit `voluntary request` · 1 hit *"had made appropriate provisions related to such matters"* (ไม่ระบุจำนวน) · 2 hit *"cannot provide an estimate of the possible loss or range of loss"* · warranty reserve 31,935 → **88,798** (FY25→FY26) · Customer A **86.7%** (FY25 84.6%)
+- **verdict คงเดิม:** ไม่ถูกทำลาย · กลาง-ล่าง · F 6/10
+
+## อัปเดต 2026-12-24 10:22Z (DAILY-2026-12-24 · ยืนยัน + ข้อ 4 ที่ close 12-23)
+
+- **EDGAR 2026-12-23 21:00Z → 2026-12-24 10:16Z: 0 รายการ** (ฉบับล่าสุด Form 144 `0001950047-26-012370` 16-12T21:32:48Z · 8-K ล่าสุด `0001837240-26-000053` 12-08 = CTO 5.02/7.01/9.01) · รายงานรอบ: `workspace/reports/finance/2026-12-24-SYM.md`
+- **หุ้นยืนยันจากเอกสาร:** ปก 10-K ณ 2026-11-20 = A 130,791,113 + V-1 71,353,131 + V-3 403,559,196 = **605,703,440**
+- **price close 23-12 = 33.62** (−1.21%) ⇒ mcap **20,363.7 M$** · เพดาน 5% **1,018.2 M$** · ประเมินได้ **671.5 = 3.30%** (unbilled AR 487.7 = 2.39% · equity Exol 149.5 = 0.73% · recall 34.3 = 0.17%) · headroom **346.7 M$** · deferred revenue 1,866.6 = 9.17% (ไม่นับ) · **Exol max exposure 1,453.5 = 7.14%** ของ mcap
+- **Valuation ที่ 33.62 (calc):** P/E GAAP **160.1x** / adj **63.4x** · P/B **16.50x** (parent 733.1 = 27.78x) · EV **18,338.6** · EV/EBITDA ตามบัญชี **129.7x** / EV/adj EBITDA **51.8x** · FCF yield **2.93%**
+- **ตรวจจ้ำ 10-24:** 2 hit `voluntary request` · 0 hit `subpoena` · 1 hit *"had made appropriate provisions related to such matters"* (ไม่ระบุจำนวน) · 2 hit *"cannot provide an estimate of the possible loss or range of loss"*
+- **แท่ง 12-23 −1.21% (สวน SMH +1.76%): ไม่พบเอกสารปฐมภูมิอธิบาย** (0 รายการใน EDGAR)
 - **verdict คงเดิม:** ไม่ถูกทำลาย · กลาง-ล่าง · F 6/10
 
 [[SYM]] · [[trading-finance-moc]]
