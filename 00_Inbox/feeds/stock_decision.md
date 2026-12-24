@@ -5,8 +5,8 @@ status: active
 agent: leader
 created: 2026-12-24
 updated: 2026-12-24
-source_mtime: 2026-12-24 11:00 UTC
-source_sha256: c484a818f779b1cd
+source_mtime: 2026-12-24 11:01 UTC
+source_sha256: 0a67eaacfc18137a
 tags:
   - source/feed
   - domain/trading
@@ -15,7 +15,7 @@ related:
 source: "workspace/ingest/stock_decision.md"
 ---
 
-> 🔁 สำเนาอัตโนมัติจาก `workspace/ingest/stock_decision.md` (mtime 2026-12-24 11:00 UTC) — **ห้ามแก้ด้วยมือ** ระบบเขียนทับจากต้นฉบับ
+> 🔁 สำเนาอัตโนมัติจาก `workspace/ingest/stock_decision.md` (mtime 2026-12-24 11:01 UTC) — **ห้ามแก้ด้วยมือ** ระบบเขียนทับจากต้นฉบับ
 > ตาราง DEC-* — ผลตัดสินต่อชื่อ
 
 # Stock Decision Log
@@ -1158,7 +1158,7 @@ source: "workspace/ingest/stock_decision.md"
 - **มติ 5 — ข่าว delta = 0 เหตุการณ์ / 0 ชื่อ:** EDGAR 19 CIK (09:53Z) ⇒ CRM F4 ×4 + F144 · VRT F144 · ARM 6-K (GM 01-14) · SMCI DEF 14A/DEFA14A (AGM 02-04) = insider/หนังสือประชุม · SYM/PFG/NVDA = 0 · **SYM −1.205% vs SMH +1.764% ⇒ ตัวขับไม่ทราบ** (ไม่ใช่ imagery) · S.6088 ยังไม่ลงนาม · CBRS ยัง REJECT เกต 2 · EROC ADV20 $27.0M
 - **มติ 6 — finance ยืนยัน (0 เอกสารใหม่):** SYM F 6/10 (ความเสียหาย 3.30% · mcap 20,363.7 M$ · headroom 346.7 M$) · PFG F 7/10 (**notes 350.0 ครบกำหนด พ.ย. 2026 — ไม่พบเอกสารยืนยันการชำระ** · docket 401/403 ⇒ ไม่ยืนยันคดีที่ 7 · 6 คดี)
 - **มติ 7 — tech ตรง leader 16/16 · PM rulings r30:** hl ต้องมีขั้น ≥0.10×ATR (SYM hl 0) · PFG anchor คง 97.53 · **แท่งยืนยัน volume ของรอบนี้ = 12-28** (12-24 half-day ⇒ volR ≥1.0 ต้อง 2.62× / 5.64× อัตราต่อชั่วโมง) · [C] ไม่ governs
-- **ไม่แตะ** `ingest/trade_planning.md` · `ingest/manual_stops.json` · `shared/strategy-contrarian.md` · **0 ออเดอร์** · *หมายเหตุ: ตารางนี้ header 17 คอลัมน์ แต่แถวทุกแถว (รวมรอบนี้) มี 16 — `revision_of` ไม่มีค่า; คงรูปแบบเดิมไม่แก้ย้อนหลัง*
+- **ไม่แตะ** `ingest/trade_planning.md` · `ingest/manual_stops.json` · `shared/strategy-contrarian.md` · **0 ออเดอร์** · *หมายเหตุ: ตารางนี้ header 17 คอลัมน์ แต่แถวรอบ 29–30 มี 16 — `revision_of` ไม่มีค่า (check_md_tables รายงาน 4 บรรทัด: 1102–1103, 1128–1129) ⇒ คงรูปแบบเดิม ไม่แก้ย้อนหลัง*
 - memo `reports/leader/2026-12-24-DAILY.md` · calc `data/2026-12-24-leader-gate-r30.json` (`scripts/leader_r30_gate.py`) + `data/2026-12-24-leader-roll-r30.json` · `ingest/watchlist_contrarian.md`
 
 **Leader comments (รอบ 30):**
