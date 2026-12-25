@@ -3,7 +3,7 @@ title: "PFG — งบ 2026 Q3"
 type: source
 status: active
 created: 2026-12-14
-updated: 2026-12-24
+updated: 2026-12-25
 agent: finance
 ticker: PFG
 period: 2026-Q3
@@ -108,6 +108,16 @@ Links: [[PFG]] · [[trading-finance-moc]]
 - **ข้อมูล EDGAR ไม่ตรงกัน (บันทึกไว้):** `items` field ของ 8-K 12-15 = `5.04,9.01` แต่เนื้อหาเอกสารมี Item 8.01 (1 hit 5.04 + 2 hit 8.01) · 0 hit 1.05 ทั้งสองทาง
 - **จำนวนคดี = 6 (secondary ถึง 12-22)** · docket วันนี้ตรวจไม่ได้ (CourtListener API **401** · Justia **403**) ⇒ "ไม่พบหลักฐานคดีที่ 7" ไม่ใช่ "ยืนยันแล้ว" · ข่าวทนาย BG&G ฉบับที่ 3 (12-23) ระบุเองว่า *"as of December 15, 2026 … has not filed"* ⇒ ไม่นับเป็นคดี
 - **ยืนยันตัวเลขเดิม:** FCF TTM **5,352.0 (32.19%)** · net debt **53.1** · maturity 12M **527.6** · rating **A-/Baa1/A-/a Stable** · blackout สิ้นสุด 15-12
+- **verdict คงเดิม:** ไม่ถูกทำลาย · กลาง-ล่าง · F 7/10
+
+## อัปเดต 2026-12-25 10:17Z (DAILY-2026-12-25 · ยืนยัน ไม่มีงบใหม่ + ข้อ 4 ที่ close 12-24 + ตรวจ notes 350.0 ซ้ำ)
+
+- **EDGAR 2026-12-24 18:00Z → 2026-12-25 10:17Z: 0 รายการ** (ฉบับล่าสุด Form 4 `0001126328-26-000272` 22-12T20:55:21Z) · **8-K ล่าสุด `0001104659-26-137427` 15-12T22:23:45Z (reportDate 10-12)** · 29 รายการตั้งแต่ 01-11-2026: **items 1.05 = 0 hit · 2.03/1.01 = 0 hit** · ไม่มี 10-K FY2026 · รายงานรอบ: `workspace/reports/finance/2026-12-25-PFG.md`
+- **price close 24-12 = 99.48** (+1.59%, leader-calc SIP) ⇒ mcap **21,127.2 M$** (212,376,467 หุ้น ปก 10-Q ณ 22-10-2026) · เพดาน 5% **1,056.4 M$** · scenario 49.9/149.7/351.5/702.9 = **0.236 / 0.709 / 1.664 / 3.327%** (view) · notes 350.0 = 1.657% · maturity 12M 527.6 = 2.497% · **P/E 10.69x** · **P/B 1.79x**
+- **notes 3.1% 350.0 ครบกำหนด พ.ย. 2026 — ตรวจซ้ำถึง 10:17Z วันนี้ ยังไม่พบเอกสารยืนยันการชำระ/รีไฟแนนซ์** (0 8-K item 2.03/1.01 · ไม่มี 10-K FY2026 · re-grep 10-Q: *"next maturity occurring in November 2026"* 1 hit)
+- **ยืนยันตัวเลขเดิม:** FCF TTM **5,352.0 (32.19%)** (OCF 1,743.7/187.1/2,077.4/1,526.7 − capex 34.4/33.8/67.6/47.1) · net debt **53.1** · maturity 12M **527.6** · rating **A-/Baa1/A-/a Stable** · D/E 38% · blackout สิ้นสุด 15-12
+- **จำนวนคดี = 6 (secondary ถึง 12-22)** · docket วันนี้ตรวจไม่ได้ (CourtListener API **401** · Justia **403**, ทดสอบ 10:24Z) · ข่าวทนาย BG&G ฉบับที่ 4 (12-24 12:00Z · ACCESS id 1554156) ระบุเองว่า *"as of December 15, 2026 … has not filed"* ⇒ ไม่นับเป็นคดี
+- **ตรวจจ้ำ 10-Q 10:17Z:** "cyber" 0 hit · "unauthorized" 0 hit · Note 15 *"generally not able to estimate the possible loss or range of loss"* 1 hit ⇒ ไม่มี impairment/สำรอง
 - **verdict คงเดิม:** ไม่ถูกทำลาย · กลาง-ล่าง · F 7/10
 
 [[PFG]] · [[trading-finance-moc]]

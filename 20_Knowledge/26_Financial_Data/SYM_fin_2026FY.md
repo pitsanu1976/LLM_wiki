@@ -3,7 +3,7 @@ title: "SYM — งบ FY2026 (Symbotic)"
 type: source
 status: active
 created: 2026-12-18
-updated: 2026-12-24
+updated: 2026-12-25
 agent: finance
 ticker: SYM
 period: 2026-FY
@@ -121,6 +121,15 @@ Q1 189.5 (30.08%) · Q2 218.0 (32.22%) · Q3 **−164.6** (−22.84%) · Q4 **35
 - **Valuation ที่ 33.62 (calc):** P/E GAAP **160.1x** / adj **63.4x** · P/B **16.50x** (parent 733.1 = 27.78x) · EV **18,338.6** · EV/EBITDA ตามบัญชี **129.7x** / EV/adj EBITDA **51.8x** · FCF yield **2.93%**
 - **ตรวจจ้ำ 10-24:** 2 hit `voluntary request` · 0 hit `subpoena` · 1 hit *"had made appropriate provisions related to such matters"* (ไม่ระบุจำนวน) · 2 hit *"cannot provide an estimate of the possible loss or range of loss"*
 - **แท่ง 12-23 −1.21% (สวน SMH +1.76%): ไม่พบเอกสารปฐมภูมิอธิบาย** (0 รายการใน EDGAR)
+- **verdict คงเดิม:** ไม่ถูกทำลาย · กลาง-ล่าง · F 6/10
+
+## อัปเดต 2026-12-25 10:17Z (DAILY-2026-12-25 · ยืนยัน ไม่มีงบใหม่ + ข้อ 4 ที่ close 12-24)
+
+- **EDGAR 2026-12-24 18:00Z → 2026-12-25 10:17Z: 0 รายการ** (ฉบับล่าสุด Form 144 `0001950047-26-012370` 16-12T21:32:48Z · 8-K ล่าสุด `0001837240-26-000053` 12-08 = CTO 5.02/7.01/9.01 · 25 รายการตั้งแต่ 01-11-2026, 0 8-K หลัง 12-08) ⇒ guidance Q1 FY2027 $805–825M / adj EBITDA $110–120M **ไม่ถูกถอน** · รายงานรอบ: `workspace/reports/finance/2026-12-25-SYM.md`
+- **price close 24-12 = 34.07** (+1.34%, leader-calc SIP) ⇒ mcap **20,636.3 M$** (605,703,440 หุ้น ปก 10-K ณ 20-11-2026) · เพดาน 5% **1,031.8 M$** · ประเมินได้ **671.5 = 3.25%** (unbilled AR 487.7 = 2.36% · equity Exol 149.5 = 0.72% · recall 34.3 = 0.17%) · headroom **360.3 (1.75%)** · deferred revenue 1,866.6 = 9.05% (ไม่นับ) · **Exol max exposure 1,453.5 = 7.04%** (ไม่ใช่ impairment)
+- **Valuation ที่ 34.07 (calc):** P/E GAAP **162.2x** / adj **64.3x** · P/B **16.72x** (total 1,233.9) / 28.15x (parent 733.1) · EV **18,611.2** · EV/EBITDA ตามบัญชี **131.6x** / EV/adj EBITDA **52.6x** · FCF yield **2.89%**
+- **ตรวจจ้ำ 10-K 10:17Z:** 2 hit `voluntary request` · 0 hit `subpoena` · 1 hit *"had made appropriate provisions related to such matters"* (ไม่ระบุจำนวน) · 2 hit *"cannot provide an estimate of the possible loss or range of loss"*
+- **แท่ง 12-24 +1.34% (สวน SMH −0.67%): ไม่พบเอกสารปฐมภูมิอธิบาย** (0 รายการใน EDGAR) · วันนี้ 12-25 ตลาดปิด ไม่มีแท่งใหม่
 - **verdict คงเดิม:** ไม่ถูกทำลาย · กลาง-ล่าง · F 6/10
 
 [[SYM]] · [[trading-finance-moc]]
